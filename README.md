@@ -10,12 +10,10 @@ Ikemen GO is an open source fighting game engine that supports resources from th
 ## Features
 Ikemen GO aims for backwards-compatibility on par with M.U.G.E.N version 1.1 Beta, while simultaneously expanding on its features in a variety of ways.
 
-This does not mean bug-for-bug emulation. Behavior may intentionally differ when matching M.U.G.E.N would mean preserving bugs, quirks, or unnecessarily limiting the engine.
-
 Refer to [our wiki](https://github.com/ikemen-engine/Ikemen-GO/wiki) to see a comprehensive list of new features that have been added in Ikemen GO.
 
 ## Installing
-Ready-to-use builds are available in the [releases section](https://github.com/ikemen-engine/Ikemen-GO/releases). Stable releases use tags such as `v1.0.0`, while release candidates use tags such as `v1.0.0-rc.1` and are marked as pre-releases. [Nightly builds](https://github.com/ikemen-engine/Ikemen-GO/releases/tag/nightly) are updated after each commit to `develop` and may be less stable.
+Ready to use builds for Windows, macOS and Linux can be found in the [releases section](https://github.com/ikemen-engine/Ikemen-GO/releases) of this repository. You can find nightly builds [here](https://github.com/ikemen-engine/Ikemen-GO/releases/tag/nightly) as well, which update on every commit.
 
 ## Running
 Download the ZIP archive that matches your operating system and extract its contents to your preferred location.
@@ -28,7 +26,7 @@ These instructions are for those interested in developing the Ikemen GO engine i
 
 ### Building
 For setup and platform-specific steps, see [BUILDING.md](./BUILDING.md).
-It covers Windows, Linux, macOS, and Android.
+It covers Windows, Linux (including ARM64), macOS (Apple Silicon and Intel), Android (APK via Docker), and the browser (WebAssembly).
 
 ### Debugging
 In order to run the compiled Ikemen GO executable, you will need to download the [engine dependencies](https://github.com/ikemen-engine/Ikemen-GO-Screenpack) and unpack them into the Ikemen-GO source directory. After that, you can use [Goland](https://www.jetbrains.com/go/) or [Visual Studio Code](https://code.visualstudio.com/) to debug.
@@ -50,7 +48,7 @@ If you run into any issues with Ikemen Go, you can report it on our [issue track
 ## License
 Ikemen GO engine is under the MIT License.
 Bundled screenpack assets are under Creative Commons licenses.
-See [LICENCE.txt](LICENCE.txt) for more details.
-This program dynamically links FFmpeg (LGPL v2.1).
+See [LICENSE.txt](LICENSE.txt) for more details.
+This program statically links FFmpeg (LGPL v2.1).
 
-The exact corresponding source for the FFmpeg build is provided on the [release page](https://github.com/ikemen-engine/Ikemen-GO/releases/latest) as `src_ffmpeg.tar.gz`. You may rebuild this application against a modified FFmpeg.
+The exact corresponding source for the FFmpeg build is provided on the [release page](https://github.com/ikemen-engine/Ikemen-GO/releases/latest) as Source-code-FFmpeg.tar.gz. You may rebuild this application against a modified FFmpeg.
