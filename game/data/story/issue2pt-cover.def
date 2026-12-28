@@ -1,0 +1,42 @@
+[Info]
+localcoord = 1280,720
+
+[SceneDef]
+font1 = PulpTitle.def
+font2 = PulpText.def
+
+[Scene 0]
+fadein.time = 20
+fadeout.time = 20
+clearcolor = 24,58,92
+end.time = 420
+layer0.font = 1,0,0,250,210,60
+layer0.offset = 640,130
+layer0.scale = 1.6,1.6
+layer0.text = PULP FIGHT
+layer0.textdelay = 0
+layer0.textwindow = 90,0,1190,720
+layer1.font = 2,0,0,255,240,215
+layer1.offset = 640,190
+layer1.scale = 1,1
+layer1.text = Nº 2: O Marinheiro
+layer1.textdelay = 0
+layer1.textwindow = 90,0,1190,720
+layer2.font = 1,0,0,255,255,255
+layer2.offset = 640,390
+layer2.scale = 0.8,0.8
+layer2.text = ESTRANHO NO CAIS!
+layer2.textdelay = 0
+layer2.textwindow = 90,0,1190,720
+layer3.font = 2,0,0,255,240,215
+layer3.offset = 640,480
+layer3.scale = 1,1
+layer3.text = No armazém do cais, de madrugada
+layer3.textdelay = 0
+layer3.textwindow = 90,0,1190,720
+layer4.font = 2,0,0,255,240,215
+layer4.offset = 640,690
+layer4.scale = 0.6,0.6
+layer4.text = [ST2-A: cover]
+layer4.textdelay = 0
+layer4.textwindow = 90,0,1190,720

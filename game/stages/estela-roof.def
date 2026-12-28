@@ -1,0 +1,168 @@
+[Info]
+name = "The newspaper roof"
+author = "Marco"
+
+[Camera]
+startx = 0
+starty = 0
+boundleft = -160
+boundright = 160
+boundhigh = -84
+boundlow = 0
+tension = 300
+verticalfollow = .5
+floortension = 200
+
+[PlayerInfo]
+p1startx = -280
+p1starty = 0
+p1facing = 1
+p2startx = 280
+p2starty = 0
+p2facing = -1
+leftbound = -4000
+rightbound = 4000
+
+[Bound]
+screenleft = 60
+screenright = 60
+
+[StageInfo]
+zoffset = 660
+autoturn = 1
+resetBG = 0
+localcoord = 1280, 720
+
+[Shadow]
+color = 0,0,0
+yscale = .2
+
+[Music]
+bgmusic = sound/cheeky-shuffle.mp3
+
+[BGdef]
+spr = stages/estela-roof.sff
+
+[BG Sky]
+type = normal
+spriteno = 0,0
+start = -800,-84
+delta = 0.78,1
+
+[Begin Action 1]
+1,0, 0,0, 150, , AS256D256
+1,0, 0,0, 3, , AS60D256
+1,0, 0,0, 4, , AS230D256
+1,0, 0,0, 2, , AS40D256
+1,0, 0,0, 170, , AS256D256
+1,0, 0,0, 3, , AS90D256
+1,0, 0,0, 260, , AS256D256
+1,0, 0,0, 2, , AS30D256
+1,0, 0,0, 3, , AS200D256
+1,0, 0,0, 2, , AS60D256
+1,0, 0,0, 90, , AS256D256
+
+[BG Star]
+type = anim
+actionno = 1
+start = -330,-84
+delta = 0.78,1
+
+[Begin Action 2]
+2,0, 0,0, 7, , A
+2,1, 0,0, 7, , A
+2,2, 0,0, 7, , A
+2,3, 0,0, 7, , A
+2,4, 0,0, 7, , A
+2,5, 0,0, 7, , A
+2,6, 0,0, 7, , A
+2,7, 0,0, 7, , A
+2,8, 0,0, 7, , A
+2,9, 0,0, 7, , A
+2,10, 0,0, 7, , A
+2,11, 0,0, 7, , A
+2,12, 0,0, 7, , A
+2,13, 0,0, 7, , A
+2,14, 0,0, 7, , A
+2,15, 0,0, 7, , A
+
+[BG Steam]
+type = anim
+actionno = 2
+start = -339,50
+delta = 0.78,1
+
+[BG Steam]
+type = anim
+actionno = 2
+start = 248,20
+delta = 0.78,1
+
+[BG Steam]
+type = anim
+actionno = 2
+start = 553,62
+delta = 0.78,1
+
+[BG Roof]
+type = normal
+spriteno = 0,1
+start = -800,468
+delta = 1,1
+
+[Begin Action 3]
+3,0, 0,0, 7
+3,1, 0,0, 7
+3,2, 0,0, 7
+3,3, 0,0, 7
+3,4, 0,0, 7
+3,5, 0,0, 7
+3,6, 0,0, 7
+3,7, 0,0, 7
+3,8, 0,0, 7
+3,9, 0,0, 7
+
+[Begin Action 4]
+4,0, 0,0, 5
+4,1, 0,0, 5
+4,2, 0,0, 5
+4,3, 0,0, 5
+4,4, 0,0, 5
+4,5, 0,0, 5
+4,6, 0,0, 5
+4,7, 0,0, 5
+4,8, 0,0, 5
+4,9, 0,0, 5
+
+[BG Page]
+type = anim
+actionno = 3
+layerno = 0
+start = -500,400
+delta = 1,1
+velocity = 2.3,0
+tile = 1,0
+tilespacing = 1900,0
+sin.y = 46,170,0
+
+[BG Page]
+type = anim
+actionno = 3
+layerno = 0
+start = 300,300
+delta = 1,1
+velocity = 3.1,0
+tile = 1,0
+tilespacing = 2600,0
+sin.y = 60,170,0
+
+[BG Page]
+type = anim
+actionno = 4
+layerno = 1
+start = -900,560
+delta = 1,1
+velocity = 4.6,0
+tile = 1,0
+tilespacing = 5200,0
+sin.y = 34,170,0

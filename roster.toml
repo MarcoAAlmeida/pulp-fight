@@ -1,0 +1,255 @@
+# Everything the game contains, who made it, and which version it is in.
+# After a change: python scripts/pulp.py update     (see AGENTS.md)
+#
+# Every entry needs an "author": the commands stop without one, and CREDITS.txt
+# is written from this file. desktop / web: which version it is in (default: desktop only).
+
+# In the order of the selection screen.
+[[character]]
+folder = "Dalva"
+name = "Dalva"
+stage = "kfm"
+web_stage = "pulp-dawn"
+web = true
+author = "Marco Almeida, drawn with AI in boterie"
+based_on = "King by Jmorphman"
+
+[[character]]
+folder = "Bootleg"
+name = "Bootleg Dalva"
+stage = "bootleg-alley"
+options = "order=0"          # never an arcade opponent
+web = true
+author = "Marco Almeida, drawn with AI in boterie"
+based_on = "King by Jmorphman"
+
+[[character]]
+folder = "Estela"
+name = "Estela Vidal"
+stage = "estela-roof"
+web = true
+author = "Marco Almeida, drawn with AI in boterie"
+based_on = "CVS Mature by tJ, on a base by Warusaki3"
+
+[[character]]
+folder = "King"
+name = "King"
+stage = "KOFXI_South_Beach_Stage"
+author = "Jmorphman"
+from = "SNK"
+
+[[character]]
+folder = "cvsmature"
+name = "Mature"
+stage = "estela-roof"
+author = "tJ, on a base by Warusaki3"
+from = "SNK"
+
+[[character]]
+folder = "Chun_Li"
+name = "Chun-Li"
+stage = "chunlistage"
+author = "Jmorphman"
+from = "Capcom"
+
+[[character]]
+folder = "cammy"
+name = "Cammy"
+stage = "MikonosIsland_Zoom"
+author = "Phantom.of.the.Server"
+from = "Capcom"
+
+[[character]]
+folder = "sakura"
+name = "Sakura"
+stage = "pulp-roof"
+author = "Phantom.of.the.Server"
+from = "Capcom"
+
+[[character]]
+folder = "DivinePoison"
+name = "Poison"
+stage = "STREET_BRAWL"
+author = "DivineWolf"
+from = "Capcom"
+
+[[character]]
+folder = "yuri"
+name = "Yuri"
+stage = "bootleg-alley"
+author = "Phantom.of.the.Server"
+from = "SNK"
+
+[[character]]
+folder = "DivineMai"
+name = "Mai"
+stage = "FFSP_Mai_Stage_Wide"
+author = "DivineWolf"
+from = "SNK"
+
+[[character]]
+folder = "DivineEliza"
+name = "Eliza"
+stage = "birthday-wide-cps"
+author = "SilentRipper and DivineWolf"
+from = "Capcom"
+
+[[character]]
+folder = "DivineBlair"
+name = "Blair"
+stage = "sfex-sky"
+author = "Dampir and DivineWolf"
+from = "Arika"
+
+[[character]]
+folder = "ryu"
+file = "normalryu.def"
+name = "Ryu"
+stage = "pulp-dawn"
+author = "Phantom.of.the.Server"
+from = "Capcom"
+
+[[character]]
+folder = "ken"
+file = "NormalKen.def"
+name = "Ken"
+stage = "pulp-roof"
+author = "Jmorphman"
+from = "Capcom"
+
+[[character]]
+folder = "shingouki"
+name = "Akuma"
+stage = "YDA_CVS_Gouki"
+author = "Phantom.of.the.Server"
+from = "Capcom"
+
+# "file" is the .def in game/stages. "menu = true" also lists it by itself, for modes where you choose a stage.
+[[stage]]
+file = "pulp-dawn"
+name = "Warehouse at dawn"
+web = true
+author = "Marco Almeida, painted with AI in boterie"
+
+[[stage]]
+file = "pulp-roof"
+name = "Newspaper roof"
+web = true
+menu = true
+author = "Marco Almeida, painted with AI in boterie"
+
+[[stage]]
+file = "estela-roof"
+name = "The newspaper roof"
+web = true
+author = "Marco Almeida, painted with AI in boterie"
+
+[[stage]]
+file = "bootleg-alley"
+name = "Behind the club"
+web = true
+author = "Marco Almeida, painted with AI in boterie"
+
+[[stage]]
+file = "kfm"
+name = "Mountainside Temple"
+author = "Elecbyte"
+note = "Creative Commons Attribution-NonCommercial 3.0"
+
+[[stage]]
+file = "KOFXI_South_Beach_Stage"
+name = "South Beach"
+author = "Misamu, sprites ripped by Wuwo"
+from = "SNK"
+
+[[stage]]
+file = "chunlistage"
+name = "Chun-Li's Stage (Chinese Rumble)"
+author = "RuFo ThE oNe"
+from = "Capcom"
+
+[[stage]]
+file = "MikonosIsland_Zoom"
+name = "Mikonos Island"
+author = "Phantom.of.the.Server"
+from = "Capcom"
+
+[[stage]]
+file = "STREET_BRAWL"
+name = "Street Brawl"
+author = "NoZ"
+
+[[stage]]
+file = "FFSP_Mai_Stage_Wide"
+name = "Mai's Stage"
+author = "Namu ami Dabutu, widescreen edit by Manny Lingle"
+from = "SNK"
+
+[[stage]]
+file = "birthday-wide-cps"
+name = "Happy Birthday Eliza!"
+author = "NeoGouki, wide edit by Kasasagi"
+from = "Capcom"
+
+[[stage]]
+file = "sfex-sky"
+name = "Garnet Sky"
+author = "LIGHTINGSONIC, base code by Cybaster's program"
+from = "Arika"
+
+[[stage]]
+file = "YDA_CVS_Gouki"
+name = "Worth of my Fists"
+author = "Master Yoda"
+from = "Capcom"
+
+# The rest come with IKEMEN GO.
+[[stage]]
+file = "stage0-720"
+name = "Training Room 720"
+author = "Elecbyte"
+note = "Creative Commons Attribution-NonCommercial 3.0"
+
+[[stage]]
+file = "stage0"
+name = "Training Room"
+author = "Elecbyte"
+note = "Creative Commons Attribution-NonCommercial 3.0"
+
+[[stage]]
+file = "stage1"
+name = "Training Stage"
+author = "Gacel"
+note = "Creative Commons Attribution 3.0"
+
+[[stage]]
+file = "stageZ"
+name = "Training Stage Z"
+author = "Phantom.of.the.Server"
+note = "Creative Commons Attribution 3.0"
+
+[[stage]]
+file = "interactivestage"
+name = "Interactive Training Stage"
+author = "Lasombra Demon and Phantom.of.the.Server"
+note = "Creative Commons Attribution 3.0"
+
+[[stage]]
+file = "stage3d"
+name = "Third Heights"
+author = "SuperFromND"
+note = "MIT licence"
+
+[[stage]]
+file = "stage3d_outline"
+name = "Third Heights (outline)"
+author = "SuperFromND"
+note = "MIT licence"
+
+# "default = true" plays in the menus and on every stage that doesn't name its own with music = "...".
+[[song]]
+file = "cheeky-shuffle.mp3"
+name = "The cheeky shuffle"
+default = true
+web = true
+author = "Marco Almeida, made with AI (ACE-Step) in boterie"

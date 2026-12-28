@@ -1,0 +1,20 @@
+[Info]
+localcoord = 1280,720
+
+[SceneDef]
+spr = bootleg-gameover.sff
+startscene = 0
+
+[Scene 0]
+fadein.time = 30
+fadeout.time = 60
+clearcolor = 0,0,0
+end.time = 420
+bg.name = S0
+
+[S0Def]
+
+[S0 Picture]
+type = normal
+spriteno = 0,0
+start = -640,0

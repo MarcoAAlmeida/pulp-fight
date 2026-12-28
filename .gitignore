@@ -92,4 +92,18 @@ build/winres/
 *.exe
 *.dll
 external/script/version
-bin/web/
+
+
+# Pulp Fight. Large files are listed in game-files.json and kept in the bucket (scripts/pulp.py files)
+!game/**/*.cmd
+!game/**/*.png
+game/**/*.sff
+game/**/*.snd
+game/**/*.mp3
+game/**/*.ogg
+game/**/*.webm
+game/**/*.glb
+game/lib/
+game/save/
+dist/
+__pycache__/

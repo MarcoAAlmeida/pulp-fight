@@ -1,0 +1,11 @@
+[FNT v2]
+fntversion = 2,00
+name = "PulpTitle"
+
+[Def]
+Type = truetype
+Size = 32,64
+Spacing = 1,1
+Offset = 0,0
+File = Pulp/AlfaSlabOne-Regular.ttf
+Blend = 1

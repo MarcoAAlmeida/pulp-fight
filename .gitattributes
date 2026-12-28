@@ -39,3 +39,6 @@ Dockerfile text eol=lf
 *.rtf	 diff=astextplain
 *.RTF	 diff=astextplain
 
+
+# Pulp Fight: the game's own files keep every byte as their authors wrote them
+game/** -text

@@ -1,0 +1,50 @@
+[Info]
+name = "Warehouse at dawn"
+author = "Marco"
+
+[Camera]
+startx = 0
+starty = 0
+boundleft = -160
+boundright = 160
+boundhigh = -144
+boundlow = 0
+tension = 300
+verticalfollow = .5
+floortension = 200
+
+[PlayerInfo]
+p1startx = -280
+p1starty = 0
+p1facing = 1
+p2startx = 280
+p2starty = 0
+p2facing = -1
+leftbound = -4000
+rightbound = 4000
+
+[Bound]
+screenleft = 60
+screenright = 60
+
+[StageInfo]
+zoffset = 660
+autoturn = 1
+resetBG = 0
+localcoord = 1280, 720
+
+[Shadow]
+color = 0,0,0
+yscale = .2
+
+[Music]
+bgmusic = sound/cheeky-shuffle.mp3
+
+[BGdef]
+spr = stages/pulp-dawn.sff
+
+[BG picture]
+type = normal
+spriteno = 0,0
+start = -800,-144
+delta = 1,1

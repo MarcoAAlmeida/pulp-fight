@@ -1,0 +1,11 @@
+[FNT v2]
+fntversion = 2,00
+name = "PulpText"
+
+[Def]
+Type = truetype
+Size = 17,34
+Spacing = 1,1
+Offset = 0,0
+File = Pulp/OpenSans-SemiBold.ttf
+Blend = 1

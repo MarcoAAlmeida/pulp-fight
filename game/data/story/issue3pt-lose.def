@@ -1,0 +1,36 @@
+[Info]
+localcoord = 1280,720
+
+[SceneDef]
+font1 = PulpTitle.def
+font2 = PulpText.def
+
+[Scene 0]
+fadein.time = 20
+fadeout.time = 20
+clearcolor = 235,222,190
+end.time = 420
+layer0.font = 1,0,0,150,30,25
+layer0.offset = 640,170
+layer0.scale = 0.9,0.9
+layer0.text = Estela
+layer0.textdelay = 0
+layer0.textwindow = 90,0,1190,720
+layer1.font = 2,0,0,35,28,24
+layer1.offset = 640,330
+layer1.scale = 1.1,1.1
+layer1.text = Vai para casa, querida. Ninguém acredita em você.
+layer1.textdelay = 0
+layer1.textwindow = 90,0,1190,720
+layer2.font = 2,0,0,150,30,25
+layer2.offset = 640,560
+layer2.scale = 0.8,0.8
+layer2.text = Mais uma vez
+layer2.textdelay = 0
+layer2.textwindow = 90,0,1190,720
+layer3.font = 2,0,0,120,100,80
+layer3.offset = 640,690
+layer3.scale = 0.6,0.6
+layer3.text = [ST3-C: back page, lose]
+layer3.textdelay = 0
+layer3.textwindow = 90,0,1190,720

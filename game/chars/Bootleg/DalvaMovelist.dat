@@ -1,0 +1,44 @@
+﻿<#f0f000>THROWS</>
+
+Hold Rush	[_B/_F]_+^2P
+Hook Buster	[_B/_F]_+^2K
+
+<#f0f000>UNIQUE ATTACKS</>
+
+Sliding Kick	_DF_+^C
+
+<#f0f000>SPECIAL MOVES</>
+
+Hadouken	_D_DF_F^P
+Venom Strike	_D_DF_F^K
+Double Strike (EX only)	_D_DF_F^2K
+Surprise Rose_EX	_F_D_DF^K
+Trap Shot_EX	_B_D_DB^K
+Tornado Kick_EX	_F_DF_D_DB_B^K
+Mirage Kick_EX	_D_DB_B^P
+
+<#f0f000>SUPER MOVES (two buttons: MAX)</>
+
+Illusion Dance	_D_DF_F_DF_D_DB_B^K
+Silent Flash	_D_DB_B_D_DB_B^K
+Phantom Strike	_D_DF_F_D_DF_F^K
+Shinku Hadoken (one bar)	_D_D^X
+
+<#f0f000>LEVEL 3 SUPER</>
+
+Secret Mirage	_F_B_DB_D_DF_F^2K
+Ryukoku Hadoken	_D_D^A
+
+<#f0f000>SYSTEM</>
+
+Forward Dash	_F_F
+_!Run	(hold)_F
+Backward Dash	_B_B
+Low Jump	_TAP_U
+High Jump	_TAP_D,_U
+Sidestep	^A_+^X
+Roll	[_B/_F]_+^A_+^X
+Parry	_TAP_F / _TAP_D
+Power Charge	^B_+^Y
+Zero Counter	(during guard)_B_DB_D^P/^K
+Custom Combo	(air also) ^C_+^Z

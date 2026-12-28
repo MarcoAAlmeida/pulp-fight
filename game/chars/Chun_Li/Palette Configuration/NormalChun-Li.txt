@@ -1,0 +1,138 @@
+; _______________________________________
+;| Chun-Li by Jmorphman                  |
+; ¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯
+;==============================================================================================
+;=======================================<INITIALIZE (PART 1)>==================================
+;==============================================================================================
+[StateDef 5900]
+type = S
+
+[State 5900, Int VarReset]
+type = VarRangeSet
+trigger1 = !RoundsExisted
+value = 0
+
+[State 5900, Float VarReset]
+type = VarRangeSet
+trigger1 = !RoundsExisted
+fvalue = 0
+
+;==============================================================================================
+;ONLY MODIFY STUFF BELOW THIS LINE
+;==============================================================================================
+[State 5900, Palette 1 (x)]
+type = VarSet
+triggerAll = !RoundsExisted
+trigger1 = PalNo = 1
+var(0) = 1 ;CHANGE THIS LINE
+
+[State 5900, Palette 2 (y)]
+type = VarSet
+triggerAll = !RoundsExisted
+trigger1 = PalNo = 2
+var(0) = 2 ;CHANGE THIS LINE
+
+[State 5900, Palette 3 (z)]
+type = VarSet
+triggerAll = !RoundsExisted
+trigger1 = PalNo = 3
+var(0) = 3 ;CHANGE THIS LINE
+
+[State 5900, Palette 4 (a)]
+type = VarSet
+triggerAll = !RoundsExisted
+trigger1 = PalNo = 4
+var(0) = 4 ;CHANGE THIS LINE
+
+[State 5900, Palette 5 (b)]
+type = VarSet
+triggerAll = !RoundsExisted
+trigger1 = PalNo = 5
+var(0) = 5 ;CHANGE THIS LINE
+
+[State 5900, Palette 6 (c)]
+type = VarSet
+triggerAll = !RoundsExisted
+trigger1 = PalNo = 6
+var(0) = 6 ;CHANGE THIS LINE
+
+[State 5900, Palette 7 (start + x)]
+type = VarSet
+triggerAll = !RoundsExisted
+trigger1 = PalNo = 7
+var(0) = 76 ;CHANGE THIS LINE
+
+[State 5900, Palette 8 (start + y)]
+type = VarSet
+triggerAll = !RoundsExisted
+trigger1 = PalNo = 8
+var(0) = 45 ;CHANGE THIS LINE
+
+[State 5900, Palette 9 (start + z)]
+type = VarSet
+triggerAll = !RoundsExisted
+trigger1 = PalNo = 9
+var(0) = 110 ;CHANGE THIS LINE
+
+[State 5900, Palette 10 (start + a)]
+type = VarSet
+triggerAll = !RoundsExisted
+trigger1 = PalNo = 10
+var(0) = 57 ;CHANGE THIS LINE
+
+[State 5900, Palette 11 (start + b)]
+type = VarSet
+triggerAll = !RoundsExisted
+trigger1 = PalNo = 11
+var(0) = 26 ;CHANGE THIS LINE
+
+[State 5900, Palette 12 (start + z)]
+type = VarSet
+triggerAll = !RoundsExisted
+trigger1 = PalNo = 12
+var(0) = 61 ;CHANGE THIS LINE
+;==============================================================================================
+;ONLY MODIFY STUFF ABOVE THIS LINE
+;==============================================================================================
+
+
+
+[State 5900, IKEMEN palette select]
+type = VarSet
+triggerAll = !RoundsExisted
+trigger1 = PalNo > 12
+var(0) = PalNo
+
+[State 5900, Mode Detection]
+type = VarSet
+triggerAll = !RoundsExisted
+trigger1 = 1
+var(40) = 0
+
+[State 5900, RemapPal]
+type = RemapPal
+triggerAll = !RoundsExisted
+trigger1 = var(0) != [7,11]
+trigger1 = var(0) != [191,208]
+source = 1,1
+dest = 1,var(0)
+
+[State 5900, RemapPal]
+type = RemapPal
+triggerAll = !RoundsExisted
+trigger1 = var(0) = [7,11]
+trigger2 = var(0) = [191,208]
+source = 1,1
+dest = var(0),0
+
+[State 5900, non-flashing pal mode on]
+type = VarSet
+triggerAll = !RoundsExisted
+trigger1 = var(0) != [7,11]
+trigger1 = var(0) != [191,208]
+var(0) = ifElse(var(0) = 12 || var(0) = 102, -1, 0)
+
+[State 5900, End]
+type = ChangeState
+trigger1 = 1
+value = 5901

@@ -1,5 +1,7 @@
 # Building Ikemen GO
 
+> IKEMEN GO's own guide, kept for building the engine. For the game, see [AGENTS.md](AGENTS.md).
+
 Ikemen GO links against **FFmpeg** (background video: VP8/VP9/Opus/Vorbis in WebM/Matroska), **libxmp** (module music: MOD/XM/S3M/IT, etc.), and **SDL2** (windowing, input, and game controller support via go-sdl2).
 All three must be available as development packages via **pkg-config** (`libav*`, `libxmp`, and `sdl2`).
 `build/build.sh` **auto-detects your OS** and, by default, **auto-builds a decoder-only libvpx and minimal FFmpeg**

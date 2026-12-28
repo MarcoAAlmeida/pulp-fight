@@ -1,0 +1,66 @@
+[Info]
+localcoord = 1280,720
+
+[SceneDef]
+spr = intro.sff
+startscene = 0
+
+[Scene 0]
+fadein.time = 20
+fadeout.time = 20
+clearcolor = 0,0,0
+end.time = 220
+bg.name = S0
+
+[S0Def]
+
+[S0 Picture]
+type = normal
+spriteno = 0,0
+start = -640,-8
+velocity = -0.5455,0
+
+[Scene 1]
+fadein.time = 20
+fadeout.time = 20
+clearcolor = 0,0,0
+end.time = 240
+bg.name = S1
+
+[S1Def]
+
+[S1 Picture]
+type = normal
+spriteno = 0,1
+start = -760,-8
+velocity = 0.5000,0
+
+[Scene 2]
+fadein.time = 20
+fadeout.time = 20
+clearcolor = 0,0,0
+end.time = 220
+bg.name = S2
+
+[S2Def]
+
+[S2 Picture]
+type = normal
+spriteno = 0,2
+start = -640,-8
+velocity = -0.5455,0
+
+[Scene 3]
+fadein.time = 20
+fadeout.time = 20
+clearcolor = 0,0,0
+end.time = 260
+bg.name = S3
+
+[S3Def]
+
+[S3 Picture]
+type = normal
+spriteno = 0,3
+start = -760,-8
+velocity = 0.4615,0

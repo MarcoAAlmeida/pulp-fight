@@ -1,0 +1,25 @@
+[Info]
+name = "Estela Vidal"
+displayname = "Estela Vidal"
+portraitscale = 0.25
+versiondate = 12,28,2026
+mugenversion = 06,14,2003
+author = "Warusaki3" ; Marco's Estela, on CVS Mature by tJ, which is based on Warusaki3's fighters
+pal.defaults = 1,2,3,4,5,6,7,8,9,10,11,12
+localcoord = 320,240
+
+[Files]
+cmd = Estela.cmd
+cns = Estela.cns
+st = Estela.cns
+st1 = groove.cns
+st2 = config.txt
+stcommon = common1.cns
+sprite = Estela.sff
+anim = Estela.air
+sound = Estela.snd
+movelist = movelist.dat
+
+[Arcade]
+intro.storyboard = intro.def
+ending.storyboard = ending.def

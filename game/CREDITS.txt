@@ -1,0 +1,66 @@
+PULP FIGHT
+
+A free, non-commercial fan game. It may not be sold or used to make money.
+https://github.com/MarcoAAlmeida/pulp-fight
+
+Thank you to everyone below. Their work is theirs; the readme each of them wrote
+is in the character's folder.
+
+CHARACTERS
+
+  Dalva: Marco Almeida, drawn with AI in boterie. Based on King by Jmorphman
+  Bootleg Dalva: Marco Almeida, drawn with AI in boterie. Based on King by Jmorphman
+  Estela Vidal: Marco Almeida, drawn with AI in boterie. Based on CVS Mature by tJ, on a base by Warusaki3
+  King: Jmorphman. From a game by SNK
+  Mature: tJ, on a base by Warusaki3. From a game by SNK
+  Chun-Li: Jmorphman. From a game by Capcom
+  Cammy: Phantom.of.the.Server. From a game by Capcom
+  Sakura: Phantom.of.the.Server. From a game by Capcom
+  Poison: DivineWolf. From a game by Capcom
+  Yuri: Phantom.of.the.Server. From a game by SNK
+  Mai: DivineWolf. From a game by SNK
+  Eliza: SilentRipper and DivineWolf. From a game by Capcom
+  Blair: Dampir and DivineWolf. From a game by Arika
+  Ryu: Phantom.of.the.Server. From a game by Capcom
+  Ken: Jmorphman. From a game by Capcom
+  Akuma: Phantom.of.the.Server. From a game by Capcom
+
+STAGES
+
+  Warehouse at dawn: Marco Almeida, painted with AI in boterie
+  Newspaper roof: Marco Almeida, painted with AI in boterie
+  The newspaper roof: Marco Almeida, painted with AI in boterie
+  Behind the club: Marco Almeida, painted with AI in boterie
+  Mountainside Temple: Elecbyte. Creative Commons Attribution-NonCommercial 3.0
+  South Beach: Misamu, sprites ripped by Wuwo. From a game by SNK
+  Chun-Li's Stage (Chinese Rumble): RuFo ThE oNe. From a game by Capcom
+  Mikonos Island: Phantom.of.the.Server. From a game by Capcom
+  Street Brawl: NoZ
+  Mai's Stage: Namu ami Dabutu, widescreen edit by Manny Lingle. From a game by SNK
+  Happy Birthday Eliza!: NeoGouki, wide edit by Kasasagi. From a game by Capcom
+  Garnet Sky: LIGHTINGSONIC, base code by Cybaster's program. From a game by Arika
+  Worth of my Fists: Master Yoda. From a game by Capcom
+  Training Room 720: Elecbyte. Creative Commons Attribution-NonCommercial 3.0
+  Training Room: Elecbyte. Creative Commons Attribution-NonCommercial 3.0
+  Training Stage: Gacel. Creative Commons Attribution 3.0
+  Training Stage Z: Phantom.of.the.Server. Creative Commons Attribution 3.0
+  Interactive Training Stage: Lasombra Demon and Phantom.of.the.Server. Creative Commons Attribution 3.0
+  Third Heights: SuperFromND. MIT licence
+  Third Heights (outline): SuperFromND. MIT licence
+
+MUSIC
+
+  The cheeky shuffle: Marco Almeida, made with AI (ACE-Step) in boterie
+
+ENGINE
+
+  IKEMEN GO, by the Ikemen team (MIT licence): https://github.com/ikemen-engine/Ikemen-GO
+  Menus, life bars and fonts of the screenpack: Ohmga Shironeko, SuperFromND, President Devon,
+  Rurouni, Elecbyte and others; see LICENSES.txt
+  Compatible with M.U.G.E.N, the engine by Elecbyte that started all this
+  Browser port: fiiight, by mathmati (MIT licence): https://github.com/mathmati/fiiight
+  Titles in Alfa Slab One, by JM Sole, and text in Open Sans, by Steve Matteson (SIL Open Font License and Apache License)
+
+Street Fighter, Capcom vs. SNK and their characters belong to Capcom; The King of Fighters,
+Fatal Fury, Art of Fighting and theirs to SNK; Blair Dame and Garnet Sky to Arika.
+This game is not made or approved by any of them.

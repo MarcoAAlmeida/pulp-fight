@@ -1,0 +1,13 @@
+[Info]
+localcoord = 1280,720
+
+[Scene 0]
+bg.name = BG0
+fadein.time = 20
+fadeout.time = 20
+end.time = 382
+
+[BG0 Film]
+type = video
+path = kata-dawn.webm
+scalemode = fit

@@ -1,0 +1,48 @@
+	<#f0f000>NORMAL THROWS</>
+Koshuto		[_B/_F]_+^2P (near opponent)
+Kirinshu		[_B/_F]_+^2K (near opponent)
+Ryuseiraku		(_AIR) [_B/_F]_+^2P (near opponent)
+
+	<#f0f000>UNIQUE ATTACKS</>
+Chudanrenshu		^LK_-^LK_-^LK (far)
+Kakusenshu		_F_+^MK
+Kintekishu		_B_+^MK
+_!Tenkukyaku		^MK
+    _!Tenshokyaku		_D_U_+^MK
+Yokusenkyaku		_F_+^HK
+Kakukyakuraku		_DF_+^HK
+Yoshiken		(during angled jump) ^HP_-^HP
+Yosokyaku		(_AIR) _D_+^MK
+Sankaku Tobi		(_AIR, near wall) _DF
+
+	<#f0f000>SPECIAL MOVES</>
+Kikoken_EX		_B_DB_D_DF_F_+^P
+Hyakuretsukyaku_EX		(mash) ^K / _B_DB_D_DF_F_+^K
+Spinning Bird Kick_EX		~D_U_+^K
+Hazanshu_EX		_F_DF_D_DB_B_+^K
+
+	<#f0f000>SUPER MOVES</>
+Kikosho_MAX		_D_DF_F_D_DF_F_+^P
+Hoyokusen_MAX		_D_DF_F_D_DF_F_+^K
+Tensei Ranka_MAX		_D_DB_B_D_DB_B_+^K
+Hosenka <#bebebe>(Lv3)</>		~B_F_B_F_+^2K
+
+	<#f0f000>SYSTEM</>
+Dash Forward		_F_F
+_!Run		(hold) _F
+Dash Backward		_B_B
+Super Jump		_TAP_D_UB / _TAP_D_U / _TAP_D_UF
+Hop		_TAP_UB / _TAP_U / _TAP_UF
+Super Hop		_TAP_D_TAP_UB / _TAP_D_TAP_UF
+Roll Forward		_F_+^LP_+^LK
+Roll Backward		_B_+^LP_+^LK
+Safe Fall		^LP_+^LK / ^2P (while falling)
+Zero Counter		_B_DB_D_+[^P/^K]
+		(during standing or crouching guard)
+Dodge		^LP_+^LK
+_!Dodge Attack		[^P/^K]
+Parry (High)		_TAP_F
+Parry (Low)		_TAP_B
+Parry (Air)		(_AIR)_TAP_F
+Power Charge		(hold) ^MP_+^MK
+Custom Combo		^HP_+^HK (_AIR also)
