@@ -1,0 +1,490 @@
+{
+ "chars/Bootleg/ending.sff": {
+  "bytes": 2881152,
+  "sha256": "526cab5712a011bd3589a032e2e7cc211c48d47da59f30d8367f03dc6629723a"
+ },
+ "chars/Bootleg/intro.sff": {
+  "bytes": 2623835,
+  "sha256": "6c53ea52c3a7d8a020fad9b062d424faf6bdef612f4a04978a40539cd503f748"
+ },
+ "chars/Bootleg/Sound.snd": {
+  "bytes": 3057044,
+  "sha256": "132f19a86ea8f87970c954ff4736410f0419bde533173996f2bb397e2f8c0591"
+ },
+ "chars/Bootleg/Sprite.sff": {
+  "bytes": 31459919,
+  "sha256": "e13da0c99ab851764ba6d551c5d9204de18061c1a8415b1812970746042f5e0e"
+ },
+ "chars/cammy/camsound.snd": {
+  "bytes": 2517148,
+  "sha256": "756eda7ed00790855cfac0799cb8bbeedffb4092eb0af018825e0991b1ee1643"
+ },
+ "chars/cammy/camsprite.sff": {
+  "bytes": 6357338,
+  "sha256": "16013182e0b592926bf2f6a18c0443af601753930f633207a6a60a7b504619cf"
+ },
+ "chars/cammy/camwin.mp3": {
+  "bytes": 145028,
+  "sha256": "a6f8b28ef5dab1c5d2bfbfae1d16fc067d9c4f7e9db061c6fdab3ad6736beb76"
+ },
+ "chars/Chun_Li/Sound.snd": {
+  "bytes": 2048448,
+  "sha256": "74634a80c65b222850aca60c7e16f39e6488d27e772cbce6bc52fb5d57d63920"
+ },
+ "chars/Chun_Li/Sprite.sff": {
+  "bytes": 15379533,
+  "sha256": "b45979a95511e69f71dee1737e317b1bfa41b01eb94156fa290d2001aa940fe0"
+ },
+ "chars/Chun_Li/storyboard/bgm.mp3": {
+  "bytes": 1758563,
+  "sha256": "f782cdaacf64ad3e2c32a1e38d17a124c99f93b4b094b4a2dc7794debb524a29"
+ },
+ "chars/Chun_Li/storyboard/story.sff": {
+  "bytes": 2383623,
+  "sha256": "8e44ce887d379be67647d9380d3840fa0e5bd8318e391aa4f818bf956658c56d"
+ },
+ "chars/cvsmature/cvsmature.sff": {
+  "bytes": 18537599,
+  "sha256": "49af89e103b97d9ea0abb32939f7e3f77d0c0a3d46c786ced949877777310c80"
+ },
+ "chars/cvsmature/cvsmature.snd": {
+  "bytes": 2594662,
+  "sha256": "144cbeff285c0105e71562d0f3173b7728ecadd4473f0db3a5e40213ca84f03c"
+ },
+ "chars/Dalva/Sound.snd": {
+  "bytes": 3057044,
+  "sha256": "132f19a86ea8f87970c954ff4736410f0419bde533173996f2bb397e2f8c0591"
+ },
+ "chars/Dalva/Sprite.sff": {
+  "bytes": 12083595,
+  "sha256": "5f79c3014c9bd7a1954e2b0b800b9b8c9f1aef7d2c4d9b21d21d1c5635de6112"
+ },
+ "chars/DivineBlair/DivineBlair.sff": {
+  "bytes": 5224614,
+  "sha256": "5119122a70de764e83308ea4f77893569196a119cab57c6a04397985c63e44c9"
+ },
+ "chars/DivineBlair/DivineBlair.snd": {
+  "bytes": 2012176,
+  "sha256": "5ee8d17a2a71bee15119f5736c4f63e57c6d6bf1beea396b1fd85b5745350102"
+ },
+ "chars/DivineEliza/DivineEliza.sff": {
+  "bytes": 12071956,
+  "sha256": "3ae85be3f1fd60bcdc6c95809aca0fc567396de55fde67506d78aa474a17bc73"
+ },
+ "chars/DivineEliza/DivineEliza.snd": {
+  "bytes": 7520253,
+  "sha256": "010b7ceb4f515c6519ccdfa8bcfa831c183c8237d6cc6de1722b84fa5c9d3ebe"
+ },
+ "chars/DivineMai/DivineMai.sff": {
+  "bytes": 16799884,
+  "sha256": "e5f1ca31106bc435e79a02a20f851971433a0131372e78f2d058aebaff467c53"
+ },
+ "chars/DivineMai/DivineMai.snd": {
+  "bytes": 3745434,
+  "sha256": "cdb9de077ffb3c4d5fd1280a2a3e081e2544c1083069ae0760d6c8b5087df828"
+ },
+ "chars/DivinePoison/DivinePoison.sff": {
+  "bytes": 5894239,
+  "sha256": "f86e008d2f679f8b5231407c68a63447f9711a88efc1782b564d8ae270d10ae7"
+ },
+ "chars/DivinePoison/DivinePoison.snd": {
+  "bytes": 4396034,
+  "sha256": "8f79279566e1ddb0ba467ab3eff3466b7fea2930d8a29872db6f2917c166c282"
+ },
+ "chars/Estela/ending.sff": {
+  "bytes": 2351887,
+  "sha256": "922232b6fe74d2ac4352b9cf7ef0eed21ecc1ef7f2db1b3f1e14436e6e6cafb6"
+ },
+ "chars/Estela/Estela.sff": {
+  "bytes": 73565738,
+  "sha256": "6a5c3f73eb2297a803ec75deb0fe06549602aa798682371da14e565e2eea5ed3"
+ },
+ "chars/Estela/Estela.snd": {
+  "bytes": 2594662,
+  "sha256": "144cbeff285c0105e71562d0f3173b7728ecadd4473f0db3a5e40213ca84f03c"
+ },
+ "chars/Estela/intro.sff": {
+  "bytes": 2990454,
+  "sha256": "fb6629124f1da6fe4c129a00b98550fbbc4110f4a0de771b182e912046b36009"
+ },
+ "chars/ken/Sound.snd": {
+  "bytes": 5839904,
+  "sha256": "f4d92b1b9aebeeb06d00b9749a0326ddab772e3826398d1a70702e8f147208fd"
+ },
+ "chars/ken/SoundSFIVEnglish.snd": {
+  "bytes": 6223114,
+  "sha256": "b5993319121cf85619373eead1a27581f1d81a01e31ac3f0c99fcdb9864db582"
+ },
+ "chars/ken/Sprite.sff": {
+  "bytes": 12324082,
+  "sha256": "c3f394d80f1a699926a500000bc3a5c66319903c04805e1431f7754cdcbe7053"
+ },
+ "chars/King/Sound.snd": {
+  "bytes": 2466610,
+  "sha256": "836afae8d90ae20c9fd7e8c3fd537dd2f0f5fa15ee2a4dd8f111144de535f84a"
+ },
+ "chars/King/Sprite.sff": {
+  "bytes": 6570162,
+  "sha256": "66d62187ac31251245acefa89c31cc27cf5bc7b1c696ccc1770f117ddf6366fe"
+ },
+ "chars/ryu/evilryu_preload.sff": {
+  "bytes": 16916,
+  "sha256": "884bf9e7ffeaea2270a3a7208c23e09739dfbf31162231ee9b3ec7da6c698e80"
+ },
+ "chars/ryu/evilwin.mp3": {
+  "bytes": 145028,
+  "sha256": "f04cb1323dc0049e7a6cd18979c465c51557db0275c28d2a5215b8d666b4cc5d"
+ },
+ "chars/ryu/ryusound.snd": {
+  "bytes": 14957722,
+  "sha256": "4945390b3312e4a5d8ae976d0e79267a995b260c42c2e9b5499cfdc485959885"
+ },
+ "chars/ryu/ryusprite.sff": {
+  "bytes": 10601162,
+  "sha256": "7738d7bf783b3189bfbf0d7b289bcafc58826b19c205f8a47d74ba239a611112"
+ },
+ "chars/ryu/ryuwin.mp3": {
+  "bytes": 145028,
+  "sha256": "706281a20bd71471782757c640517756f63a7f5268ce9412f6bca48056dbc802"
+ },
+ "chars/sakura/saksound.snd": {
+  "bytes": 4109100,
+  "sha256": "5f57fdc255c57c228dde3d2a01d1c6363e5fee676c9144920ab7df455e8ccef9"
+ },
+ "chars/sakura/saksprite.sff": {
+  "bytes": 4265227,
+  "sha256": "6402877c92eab847a11b43a1ab9faf363acefab056bc951095e45c69cb22a359"
+ },
+ "chars/sakura/sakwin.mp3": {
+  "bytes": 145028,
+  "sha256": "be417bf7332dff07984a08fa54b2188fdf98daf6c7fb1d213dafb71e2cb6e427"
+ },
+ "chars/shingouki/shinsound.snd": {
+  "bytes": 5097224,
+  "sha256": "3f09f05cf8a88c0cafa203f150b8a276bed4ad4f36727fba9817ececedd48ef7"
+ },
+ "chars/shingouki/shinsprite.sff": {
+  "bytes": 10006043,
+  "sha256": "d68ed1c8b0c5103210737b7b86d561568e77b08112e6b4fc6a8f8989a33bef92"
+ },
+ "chars/shingouki/shinwin.mp3": {
+  "bytes": 241164,
+  "sha256": "59f7ae37d7e4824ebd89e1598b10430317de9c9aad13b2101a070484d95be317"
+ },
+ "chars/yuri/yurisound.snd": {
+  "bytes": 4397150,
+  "sha256": "4fe70072c8655bdd7ddfaaccc37cdaceb9e123fafaa2b1d289e5d412478e9ed4"
+ },
+ "chars/yuri/yurisprite.sff": {
+  "bytes": 6194358,
+  "sha256": "da954f5962a7bd14c598ddf3dddacded174a9854ede64936efbe2a6011939a10"
+ },
+ "chars/yuri/yuriwin.mp3": {
+  "bytes": 145028,
+  "sha256": "1eadaf7a4194de4ec955661dce7cfc3cd2319a8048306550064ab65c6ebb758f"
+ },
+ "data/common.snd": {
+  "bytes": 474696,
+  "sha256": "f2fb74fe35eef606f2fcaadeb498956deda9be3b2e888c2c8f30a38732152efa"
+ },
+ "data/fight.sff": {
+  "bytes": 636607,
+  "sha256": "0e5f749f918d3c503e854371e95ce77f7823661ed9aff7f341a2b3d0616905df"
+ },
+ "data/fight.snd": {
+  "bytes": 6364882,
+  "sha256": "2221f119e23bd4d1ee0f2d2cf02da53e20fdafadf84c10b7d9838df3e4ab063c"
+ },
+ "data/fightfx.sff": {
+  "bytes": 394640,
+  "sha256": "951ade9e89347a83ff2f8d6f3a6acc6c2026cb623a0d17708139a89b34f3367c"
+ },
+ "data/glyphs.sff": {
+  "bytes": 154674,
+  "sha256": "849e61c5cc15a16dd0b1beda0ed9ee800b6b630e72b696e5b0733955f81e6a6f"
+ },
+ "data/gofx/gofx.sff": {
+  "bytes": 173241,
+  "sha256": "3d729a755cd1cf1a00c01772d689ce3c8e3e4ae4a1a94f39afe7ad3a94e77e6e"
+ },
+ "data/gofx/gofx.snd": {
+  "bytes": 226338,
+  "sha256": "74e0313b33ec67d9cc5fb6007bb2defe17f730ad8a890c53be370835721e9207"
+ },
+ "data/ikemen1/bootleg-continue.sff": {
+  "bytes": 291287,
+  "sha256": "945aadd8d184bab063e9c40c0707819093fd9c274c9da58fdcfe6e5ee49baa40"
+ },
+ "data/ikemen1/bootleg-gameover.sff": {
+  "bytes": 331535,
+  "sha256": "956c55303f26196284e3ef339bc3a9426204b40f3bb3d1dcd4c047666edeb6af"
+ },
+ "data/ikemen1/bootleg-title.sff": {
+  "bytes": 14976261,
+  "sha256": "670c5823dc8cdb2eed532f61a35b1e71f481a100b668e6b59014c902b75dd0be"
+ },
+ "data/ikemen1/fonts/Action.sff": {
+  "bytes": 183999,
+  "sha256": "8fdadac64e8a04a38ca79981a7cc9fb5739bac95c4dded2ec0e24496adacf780"
+ },
+ "data/ikemen1/fonts/ComboCounter.sff": {
+  "bytes": 23929,
+  "sha256": "7e4aca133fa91995109f9cbccb3ea5415e17199e4508982aa344ef9c4337849c"
+ },
+ "data/ikemen1/fonts/HitNum.sff": {
+  "bytes": 47155,
+  "sha256": "aa1989738f433848ab2e727eef9e8ff0a06bcc8a13d435a772f695217975d8e5"
+ },
+ "data/ikemen1/fonts/Menu1.sff": {
+  "bytes": 135042,
+  "sha256": "93f574d227f410dc468fe0f04e3f8b4f0a110ad57a2946f8e25b8690b9da1f68"
+ },
+ "data/ikemen1/fonts/Menu2.sff": {
+  "bytes": 108003,
+  "sha256": "7c9bfeb2430bd62f80cab8c0f54c1d105758d91e3e4e16e5bc8584a0dcf28aed"
+ },
+ "data/ikemen1/fonts/Menu2Small.sff": {
+  "bytes": 57496,
+  "sha256": "50608a85cda4421372a6e00eb2c855805fe513c6b2409136d7639cb983f9058a"
+ },
+ "data/ikemen1/fonts/Pixel.sff": {
+  "bytes": 29065,
+  "sha256": "c96bb25ea4dd7526b1bd11a66468a3e316b29140729727251b1d5e143d3eac26"
+ },
+ "data/ikemen1/fonts/PixelFlat.sff": {
+  "bytes": 18160,
+  "sha256": "5b1f72ae9680532f56cdcf3f013e4301b599fb0ef432203552d6aaf377cdf7ad"
+ },
+ "data/ikemen1/fonts/PowerbarNum.sff": {
+  "bytes": 12678,
+  "sha256": "b9579be3dec03d9534d92b5aeb881c3bfd47034a513d7d107392823063912a2e"
+ },
+ "data/ikemen1/fonts/Round.sff": {
+  "bytes": 100013,
+  "sha256": "c205362ac0c3e4c24e85f98537fd603361c5fc8a0f122bf31146c4174736c660"
+ },
+ "data/ikemen1/fonts/Timer.sff": {
+  "bytes": 18513,
+  "sha256": "03fd845b74b12e2e08d7fb590f7cac143ff94848e9de454eb28c1eb868ef82e6"
+ },
+ "data/ikemen1/system.sff": {
+  "bytes": 9160953,
+  "sha256": "5f4f52303700fa100fc29a0ff6aa420152bcd146947c24c285dac5109eb6d5f9"
+ },
+ "data/system.snd": {
+  "bytes": 3685727,
+  "sha256": "d2369050a1f55bf95c5691025597e2e5bfcc68c9e53d207ea582edc1dd9464e4"
+ },
+ "font/arcade.sff": {
+  "bytes": 42084,
+  "sha256": "725878e48f07f4d0f3b7d35e9c0fc33c3047ecf40a4a2a480671d9a4ec474b90"
+ },
+ "font/default-3x5-bold.sff": {
+  "bytes": 4836,
+  "sha256": "38d9a9c24e4f912009a08f90126f91224593596d56d6b7e9c6a06db1843305fc"
+ },
+ "font/default-3x5.sff": {
+  "bytes": 4319,
+  "sha256": "469249a9032b8535e96838ad77f93733c6fffc0204dff51dd0580408960f656d"
+ },
+ "font/ending-2.sff": {
+  "bytes": 14024,
+  "sha256": "f494abf5f254d9e9a384a2d6f0532a5348f0924f3f0482d1829c3adf6fbb2431"
+ },
+ "font/enter48.sff": {
+  "bytes": 44010,
+  "sha256": "7be81d5db12ceb09f0494ba2d3f089e1988e5fdc964069c6182569ff58f1590c"
+ },
+ "font/f-4x6.sff": {
+  "bytes": 5287,
+  "sha256": "11f760d5869fdfda906c7694350e940ac1f40a697ceceef7fabbde0d0e863cd1"
+ },
+ "font/f-6x9.sff": {
+  "bytes": 6619,
+  "sha256": "351aebd4bec316920e74cca1cea6ec91e29431d519fb2e02a1d50690af3a920d"
+ },
+ "font/font2.sff": {
+  "bytes": 6514,
+  "sha256": "069b3a31dd6b186a4cc7d624ce3210b31774308063903d92dbec6e97cfe736a3"
+ },
+ "font/name14.sff": {
+  "bytes": 20563,
+  "sha256": "86f45188f026619913187ef560866ea09bb7564993b5cb473e8e95b6b4aa4d51"
+ },
+ "font/num1.sff": {
+  "bytes": 10103,
+  "sha256": "4b52368111705a6197d0a0fbd71e28e708bb9b24f23592cf653a05a2b7fffd4f"
+ },
+ "font/num48.sff": {
+  "bytes": 16304,
+  "sha256": "b100ba7c7e4430532175ac864207a61e4131b07777d293c269e62ca0ba419702"
+ },
+ "font/num72.sff": {
+  "bytes": 68129,
+  "sha256": "3110f8bebc9756002d8c3cb258e7955b1d91f91b29cd760d251bde9018a6e63a"
+ },
+ "Ikemen_GO.exe": {
+  "bytes": 14512128,
+  "sha256": "c869a7fb0112257a6a581fa2d66ca76a9860b5b6ec500be38f8e480f6bf79cf7"
+ },
+ "lib/avcodec-61.dll": {
+  "bytes": 1264128,
+  "sha256": "542902a3b8ed6384a4f21603a7a5f6e98d81c5540dad04182fa2e05445c4e3bd"
+ },
+ "lib/avdevice-61.dll": {
+  "bytes": 14848,
+  "sha256": "783d1d6a829f6fbb0136112364b3205d163aff4e812ab4b341ae036c84e1002e"
+ },
+ "lib/avfilter-10.dll": {
+  "bytes": 196096,
+  "sha256": "ec5c5909451f56a2ecc7b7a70817e43f0a9159e845715dd51456b1d8f6a95a35"
+ },
+ "lib/avformat-61.dll": {
+  "bytes": 399360,
+  "sha256": "cea46455667bff9eec92498c62285955f7665ee6af61c195899f8521f7b2f840"
+ },
+ "lib/avutil-59.dll": {
+  "bytes": 1035264,
+  "sha256": "037432ba5ecde6c635bcfd81d412177b5ede85a7c8e8789c930fb0fa23ac3b64"
+ },
+ "lib/libgcc_s_seh-1.dll": {
+  "bytes": 150998,
+  "sha256": "b37c1770c8ca092700875845b34918803ee6311573eba1c32ff4b1166e4a0e1e"
+ },
+ "lib/libstdc++-6.dll": {
+  "bytes": 2661299,
+  "sha256": "887c21dbe2a211ac4d1a790e4f608b7dee27fae12352856963004e7a715d2e6c"
+ },
+ "lib/libwinpthread-1.dll": {
+  "bytes": 63840,
+  "sha256": "2e74ef2965ec0d8f7e0543f40293b212d2f5c8680de147643ea6dd4b8b5cb749"
+ },
+ "lib/libxmp.dll": {
+  "bytes": 844252,
+  "sha256": "0134f1cdc3de2778cd11f5061a0408f05673df708a56b380cb9b1213ef7970df"
+ },
+ "lib/SDL2.dll": {
+  "bytes": 2412441,
+  "sha256": "47a3b27654832d9f7e5719c88078210a3dbfd6407b559c5a3c4eb8ab7d0ebdb6"
+ },
+ "lib/swresample-5.dll": {
+  "bytes": 122368,
+  "sha256": "68e010ce6000fecc4d145870b03b758e11d74c23178bcb8357c2a8d74ffe6ae7"
+ },
+ "lib/swscale-8.dll": {
+  "bytes": 666624,
+  "sha256": "a5871579d1245b07432ee614c2fdc0bd3ef8617e4824edfa13b5335b4dd91a35"
+ },
+ "sound/cheeky-shuffle.mp3": {
+  "bytes": 3218714,
+  "sha256": "7904ceaf842a06e6b808e04e547fa632860ac38a86d02d08522eca6e1776f3a3"
+ },
+ "stages/birthday.sff": {
+  "bytes": 1078852,
+  "sha256": "ee8c7e31a94ce22b01e68ba74820455ce5bff276cc5bfb602c055c09a4578aca"
+ },
+ "stages/bootleg-alley.sff": {
+  "bytes": 707284,
+  "sha256": "19e19bff790ca7c79b4dc638f59580b64aa478e252c0aff027c6e19e3baa3832"
+ },
+ "stages/chunlistage.sff": {
+  "bytes": 491601,
+  "sha256": "716930065d2c1d188c575d0083df4843009781bc764de58f901b167d49406516"
+ },
+ "stages/estela-roof.sff": {
+  "bytes": 3742792,
+  "sha256": "b68645985ff4b9407645fdf6f8c918d54dfca5d92c794a330bf5d109556767f4"
+ },
+ "stages/FFSP_Mai_Stage_Wide.sff": {
+  "bytes": 1606241,
+  "sha256": "70adba0ec8882a2b4fc85ef6ab53aea70185f92704b12e34ed7f46aa6ce989ac"
+ },
+ "stages/interactivestage/interactivestageChar.sff": {
+  "bytes": 39728,
+  "sha256": "16dd3189229007302c5f1df99e09aee6c94e6fbc38e991fe4a9a3113a032af9f"
+ },
+ "stages/interactivestage/interactivestageChar.snd": {
+  "bytes": 616744,
+  "sha256": "60bdae73d057df6df6123c1ed6484a4f85527b2d8e5cce5084b73ec048644db8"
+ },
+ "stages/interactivestage.sff": {
+  "bytes": 36674,
+  "sha256": "f67f299f1d0455d2fcb9116b99d4221c950287764beea137e06ecab658e61ec2"
+ },
+ "stages/kfm.sff": {
+  "bytes": 111995,
+  "sha256": "58fde3f451f38c1d1f7b9699afecd94862c3f0467afc360253cd62ccda06492b"
+ },
+ "stages/KOFXI_South_Beach_Stage.sff": {
+  "bytes": 390890,
+  "sha256": "36c0e7b2c07daf1e75d4bd13e422492bbab40c9af8286035e536da71d84c714e"
+ },
+ "stages/MikonosIsland.sff": {
+  "bytes": 198162,
+  "sha256": "9a7ef30db78e5b997a33e80cf01d45b2e0419552cb4f363fec0072ac0e31835e"
+ },
+ "stages/pulp-dawn.sff": {
+  "bytes": 668549,
+  "sha256": "644dac963c319fdbc0b429097f9b68258d6f4ac6b925c2723c7330d6aea7e41c"
+ },
+ "stages/pulp-roof.sff": {
+  "bytes": 11427,
+  "sha256": "75bfbbcdea236a6d8cffe8f3c91ca19637a6969032a74eaf42b45db4834009c2"
+ },
+ "stages/sfex-sky.sff": {
+  "bytes": 3723007,
+  "sha256": "80ec15512e60c45c80d35e7c0ad02432cf262e622da9ed999584d4f96f86be15"
+ },
+ "stages/stage0-720.sff": {
+  "bytes": 120789,
+  "sha256": "8e9ed27b47923d0e9edce2e22096ae9deeb7c578fea6815b92a184e158ad8102"
+ },
+ "stages/stage0.sff": {
+  "bytes": 9740,
+  "sha256": "1073f2b4d22f34436fec9e90847b81109a270780a906054211f9a9acc144514c"
+ },
+ "stages/stage1.sff": {
+  "bytes": 8318,
+  "sha256": "6dfc3077cc2234e4f6096bcfc3e5d769654dca0d26589d74cf070ba5f9571b04"
+ },
+ "stages/stage3d.glb": {
+  "bytes": 12102424,
+  "sha256": "ca2139c06b206c686ab9dc955d4e34b8b7572573009f9350104594d6eeba7521"
+ },
+ "stages/stage3d.sff": {
+  "bytes": 11837,
+  "sha256": "fc44c67ec55ef0703cecaa6c28d927dd4ae44e9b013168e0b8bb3a99823215fb"
+ },
+ "stages/stage3d_outline.glb": {
+  "bytes": 12112576,
+  "sha256": "cb11b16b5e0afa6e1bc9b5dda195c7b7de473b270fc56475887393898906d896"
+ },
+ "stages/stage3d_outline.sff": {
+  "bytes": 16781,
+  "sha256": "2eada9f4612451bec40484890f07fb616c643b62a5c1f89fdd47fbbbfd0c1c8a"
+ },
+ "stages/stageZ.sff": {
+  "bytes": 12672,
+  "sha256": "b8f1969633ca66893d648b723f69fb087a2c6a07eab6f4c7f66a552cbc4be464"
+ },
+ "stages/STREET_BRAWL.sff": {
+  "bytes": 7978523,
+  "sha256": "f80c025b5d41916d9a58887a3e8030e7550f14076289c5b4383fdc40a239cbf7"
+ },
+ "stages/YDA_CVS_Gouki.sff": {
+  "bytes": 3633238,
+  "sha256": "d3b58b7e51773f30672de8cdd26b928a219bd5287a64904556c29ab15aec69bf"
+ },
+ "video/ik_credits.webm": {
+  "bytes": 589238,
+  "sha256": "8a34adc4da04999923f1f04ad9504539dcb5e7f6128274226c1d9b30b87a25b2"
+ },
+ "video/ik_logo.webm": {
+  "bytes": 625870,
+  "sha256": "8a876c6f7db2d3e1645a5f8d294473106e38412ffafc7d2f30dcbe8dfcb62296"
+ },
+ "video/kata-dawn.webm": {
+  "bytes": 4096271,
+  "sha256": "78aa1f95ecfc85e8cecfa3279fa6980395514c0cbfaf9e88e6e4bc3d3f83c5f7"
+ }
+}
