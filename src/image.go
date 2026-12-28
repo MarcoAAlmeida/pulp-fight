@@ -1377,7 +1377,23 @@ func (s *Sprite) readV2(f io.ReadSeeker, offset int64, datasize uint32) error {
 			rect = img.Bounds()
 			rgba, ok = img.(*image.RGBA)
 
-			if !ok {
+			if pi, isPal := img.(*image.Paletted); isPal {
+				// Much faster than draw.Draw, which converts pixel by pixel
+				// through the color interfaces.
+				var lut [256][4]uint8
+				for i, c := range pi.Palette {
+					r, g, b, a := c.RGBA()
+					lut[i] = [4]uint8{uint8(r >> 8), uint8(g >> 8), uint8(b >> 8), uint8(a >> 8)}
+				}
+				rgba = image.NewRGBA(rect)
+				for y := 0; y < rect.Dy(); y++ {
+					row := pi.Pix[y*pi.Stride : y*pi.Stride+rect.Dx()]
+					out := rgba.Pix[y*rgba.Stride : y*rgba.Stride+4*rect.Dx()]
+					for x, i := range row {
+						copy(out[4*x:4*x+4], lut[i][:])
+					}
+				}
+			} else if !ok {
 				rgba = image.NewRGBA(rect)
 				draw.Draw(rgba, rect, img, rect.Min, draw.Src)
 			}

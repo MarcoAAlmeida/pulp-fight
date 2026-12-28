@@ -95,6 +95,7 @@ const (
 	gl_ARRAY_BUFFER                = 0x8892
 	gl_ELEMENT_ARRAY_BUFFER        = 0x8893
 	gl_STATIC_DRAW                 = 0x88E4
+	gl_STREAM_DRAW                 = 0x88E0
 	gl_DYNAMIC_DRAW                = 0x88E8
 	gl_FRAMEBUFFER                 = 0x8D40
 	gl_READ_FRAMEBUFFER            = 0x8CA8

@@ -8,6 +8,7 @@ import (
 	"io"
 	"math"
 	"os"
+	"runtime"
 	"sync"
 
 	"github.com/gopxl/beep/v2"
@@ -331,6 +332,11 @@ func (bgm *Bgm) Stop() {
 	bgm.pauseVolumeApplied = false
 }
 
+// memFile is a file already read into memory.
+type memFile struct{ *bytes.Reader }
+
+func (memFile) Close() error { return nil }
+
 func (bgm *Bgm) Open(filename string, loop, bgmVolume, bgmLoopStart, bgmLoopEnd, startPosition int, freqmul float32, loopcount int) {
 	// Right away, cancel any running goroutines.
 	bgm.mu.Lock()
@@ -363,6 +369,14 @@ func (bgm *Bgm) Open(filename string, loop, bgmVolume, bgmLoopStart, bgmLoopEnd,
 		// sys.bgm = *newBgm() // removing this gets pause step playsnd to work correctly 100% of the time
 		LogMessage("Failed to open BGM: %v", err)
 		return
+	}
+	// Read the song once: the decoders ask for a few bytes at a time, and in
+	// the browser each request is a slow call out of WebAssembly.
+	if data, rerr := io.ReadAll(f); rerr == nil {
+		f.Close()
+		f = memFile{bytes.NewReader(data)}
+	} else {
+		f.Seek(0, io.SeekStart)
 	}
 	var format beep.Format
 	if HasExtension(bgm.filename, ".ogg") {
@@ -438,7 +452,8 @@ func (bgm *Bgm) Open(filename string, loop, bgmVolume, bgmLoopStart, bgmLoopEnd,
 	speaker.Play(bgm.ctrl)
 
 	// Handle the RAM swap in the background (only for looped BGM and only if the user enabled it)
-	if lc != 0 && sys.cfg.Sound.BGMRAMBuffer && bgm.format != "xmp" {
+	// Never in the browser: there is one thread, so this would freeze the game for seconds.
+	if lc != 0 && runtime.GOOS != "js" && sys.cfg.Sound.BGMRAMBuffer && bgm.format != "xmp" {
 		// go func(ctx context.Context) {
 		// Changing this to SafeGo should be safe because ctx has already been captured above
 		SafeGo(func() {

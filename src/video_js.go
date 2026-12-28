@@ -45,6 +45,8 @@ type bgVideo struct {
 	loop      bool
 	playing   bool
 	visible   bool
+	muted     bool // set by System.tickSound (character sound and music muting)
+	volume    int
 	// inMixer mirrors the native mixer attachment: after MixerCleared the
 	// audio stays muted until SetPlaying(true) "re-attaches" it.
 	inMixer bool
@@ -81,6 +83,7 @@ func (bgv *bgVideo) Open(filename string, volume int, sm BgVideoScaleMode, sf Bg
 
 	bgv.scaleMode = sm
 	bgv.loop = loop
+	bgv.volume = volume
 	bgv.playing = false
 	bgv.visible = true
 	bgv.inMixer = true
@@ -110,10 +113,6 @@ func (bgv *bgVideo) Open(filename string, volume int, sm BgVideoScaleMode, sf Bg
 	el.Call("setAttribute", "playsinline", "")
 	el.Set("loop", loop)
 	el.Set("preload", "auto")
-	// Native maps volume through the BGM/master dB curve
-	// (updateAudioVolume); the browser approximates with the element's
-	// linear volume alone.
-	el.Set("volume", float64(Clamp(int32(volume), 0, 100))/100)
 	el.Set("src", bgv.blobURL)
 	el.Call("load")
 	bgv.el = el
@@ -146,12 +145,27 @@ func (bgv *bgVideo) Open(filename string, volume int, sm BgVideoScaleMode, sf Bg
 	})
 
 	bgv.opened = true
+	bgv.updateAudioVolume()
 	return nil
 }
 
 // updateMuted recomputes the element's muted flag from all audio gates.
 func (bgv *bgVideo) updateMuted() {
-	bgv.el.Set("muted", bgv.gestureMuted || !bgv.visible || !bgv.inMixer)
+	bgv.el.Set("muted", bgv.gestureMuted || bgv.muted || !bgv.visible || !bgv.inMixer)
+}
+
+// updateAudioVolume is called every tick for stage videos. The native backend
+// maps the volume through the BGM/master dB curve; the browser approximates it
+// with the element's linear volume.
+func (bgv *bgVideo) updateAudioVolume() {
+	if !bgv.opened {
+		return
+	}
+	volume := float64(Clamp(int32(Min(bgv.volume, sys.cfg.Sound.MaxBGMVolume)), 0, 100)) / 100 *
+		float64(Clamp(int32(sys.cfg.Sound.BGMVolume), 0, 100)) / 100 *
+		float64(Clamp(int32(sys.cfg.Sound.MasterVolume), 0, 100)) / 100
+	bgv.el.Set("volume", volume)
+	bgv.updateMuted()
 }
 
 func (bgv *bgVideo) installGestureHook() {

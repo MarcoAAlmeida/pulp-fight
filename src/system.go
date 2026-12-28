@@ -890,7 +890,18 @@ func (s *System) await(fps int) bool {
 
 	switch {
 	case diff >= 0 && diff < waitDuration+2*time.Millisecond:
-		time.Sleep(diff)
+		if runtime.GOOS == "js" {
+			// Wait by screen refreshes, never by timer: a timer ends in the
+			// middle of a refresh, the work then runs past the next one, and
+			// a 60 Hz screen shows 30 frames. 5 ms of slack still paces
+			// 90, 120 and 144 Hz screens.
+			for due := now.Add(diff); time.Until(due) > 5*time.Millisecond; {
+				s.window.SwapBuffers()
+			}
+			now = time.Now()
+		} else {
+			time.Sleep(diff)
+		}
 		fallthrough
 	case now.Sub(s.redrawWait.lastDraw) > 250*time.Millisecond:
 		fallthrough

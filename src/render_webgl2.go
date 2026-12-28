@@ -1652,7 +1652,9 @@ func (r *Renderer_WebGL2) SetModelTexture(name string, tex Texture) {
 func (r *Renderer_WebGL2) SetVertexData(values ...float32) {
 	data := f32.Bytes(binary.LittleEndian, values...)
 	glBindBuffer(gl_ARRAY_BUFFER, r.vertexBuffer)
-	glBufferData(gl_ARRAY_BUFFER, data, gl_STATIC_DRAW)
+	// Rewritten for every sprite. As STATIC_DRAW, Chrome on Windows waits for
+	// the GPU at each rewrite: 25 fps instead of 60 in a fight.
+	glBufferData(gl_ARRAY_BUFFER, data, gl_STREAM_DRAW)
 }
 
 func (r *Renderer_WebGL2) SetModelVertexData(bufferIndex uint32, values []byte) {
