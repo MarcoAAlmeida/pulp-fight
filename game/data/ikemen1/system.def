@@ -45,7 +45,7 @@ fight = fight.def           ;Fight definition filename
 font1 = f-4x6.def
 font2 = ikemen1/fonts/Pixel.def
 font3 = ikemen1/fonts/Menu2.def
-font4 = ikemen1/fonts/Menu1.def
+font4 = ikemen1/fonts/PulpMenu.def
 font5 = Open_Sans.def
 ;font5.height = 36          ;Uncomment to override the size of the font (Truetype fonts only)
 font6 = infofont.def
@@ -65,13 +65,13 @@ module =                    ;External Lua code
  ;Music will continue to play between screens if the files names
  ;are the same, and both BGMs are specified to loop.
   ;Music to play at title screen.
-title.bgm = sound/cheeky-shuffle.mp3 
+title.bgm = sound/best-jazz-club.mp3 
 title.bgm.volume = 100    ;volume scaling factor in percent. 100 is default
 title.bgm.loop = 1        ;Set to 0 to prevent looping
 title.bgm.loopstart = 
 title.bgm.loopend = 
   ;Music to play at char select screen.
-select.bgm = sound/cheeky-shuffle.mp3 
+select.bgm = sound/suspenseful-jazz.mp3 
 select.bgm.volume = 100
 select.bgm.loop = 1
 select.bgm.loopstart = 
@@ -128,7 +128,7 @@ menu.pos = 1240,330
 menu.tween.factor = 0.5
 menu.item.font = 4,0,-1
 menu.item.active.font = 4,0,-1, 123,206,255
-menu.item.spacing = 0, 54
+menu.item.spacing = 0, 52
 menu.item.layerno = 2
 menu.item.active.layerno = 2
 
@@ -174,8 +174,8 @@ textinput.overlay.alpha = 0, 128
 
 ; These parameters define the window in which the items are visible
 ; in.
-menu.window.margins.y = 40, 30
-menu.window.visibleitems = 6
+menu.window.margins.y = 64, 30
+menu.window.visibleitems = 7
 menu.boxcursor.visible = 0         ;Set to 1 to enable default cursor display
 menu.boxcursor.tween.snap = 1      ;Set to 0 to disable cursor snap on menu section change
 menu.boxcursor.tween.factor = 0.5
@@ -188,72 +188,42 @@ cancel.snd = 100,2
 ; Flexible submenu grouping.
 ;Full documentation of this feature is available on Ikemen GO features wiki
 
-; Submenu: Arcade
+; Story; its issues are added before storymode.back
+menu.itemname.storymode = STORY
+menu.itemname.storymode.back = BACK
+
+; Arcade
 menu.itemname.menuarcade = ARCADE
 menu.itemname.menuarcade.arcade = SINGLE MODE
 menu.itemname.menuarcade.teamarcade = TEAM ARCADE
 menu.itemname.menuarcade.teamcoop = TEAM CO-OP
+menu.itemname.menuarcade.menumore = MORE MODES
+menu.itemname.menuarcade.menumore.survival = SURVIVAL
+menu.itemname.menuarcade.menumore.survivalcoop = SURVIVAL CO-OP
+menu.itemname.menuarcade.menumore.timeattack = TIME ATTACK
+menu.itemname.menuarcade.menumore.watch = CPU MATCH
+menu.itemname.menuarcade.menumore.back = BACK
 menu.itemname.menuarcade.back = BACK
 
-; Submenu: Versus
-menu.itemname.menuversus = VS MODE
-menu.itemname.menuversus.versus = 1P VS 2P
-menu.itemname.menuversus.teamversus = TEAM VERSUS
-menu.itemname.menuversus.versuscoop = VERSUS CO-OP
+; Versus
+menu.itemname.menuversus = VERSUS
 menu.itemname.menuversus.freebattle = QUICK MATCH
+menu.itemname.menuversus.versus = 1P VS 2P
 menu.itemname.menuversus.back = BACK
 
-; Submenu: Story Mode
-menu.itemname.storymode = STORY
-; story arcs menu items are automatically added before storymode.back
-menu.itemname.storymode.back = BACK
-
-; Submenu: Network
-menu.itemname.menunetwork = NETWORK
-menu.itemname.menunetwork.serverhost = HOST GAME
-menu.itemname.menunetwork.serverjoin = JOIN GAME
-menu.itemname.menunetwork.back = BACK
-
-; known IP addresses show up before serverjoin.back item
-menu.itemname.menunetwork.serverjoin.joinadd = NEW ADDRESS
-menu.itemname.menunetwork.serverjoin.back = BACK
-
-; This group is hidden and should not be moved to other menus.
-; It's opened automatically, after synchronization with online player.
+; Hidden: opened by the game once another player has connected
 menu.itemname.server.netplayversus = VERSUS 2P
 menu.itemname.server.netplayteamcoop = ARCADE CO-OP
 menu.itemname.server.netplaysurvivalcoop = SURVIVAL CO-OP
 menu.itemname.server.back = EXIT
 
-; Submenu: Practice
-menu.itemname.menupractice = PRACTICE
-menu.itemname.menupractice.training = TRAINING
-menu.itemname.menupractice.back = BACK
-
-; Submenu: Mission
-menu.itemname.menumission = MISSION
-menu.itemname.menumission.survival = SURVIVAL
-menu.itemname.menumission.survivalcoop = SURVIVAL CO-OP
-menu.itemname.menumission.timeattack = TIME ATTACK
-menu.itemname.menumission.bonusgames = BONUS GAMES
-menu.itemname.menumission.back = BACK
-
-; Submenu: Mission => Bonus Games
-; bonus characters menu items are automatically added before bonusgames.back
-menu.itemname.menumission.bonusgames.back = BACK
-
-; Submenu: Watch Mode
-menu.itemname.menuwatch = WATCH MODE
-menu.itemname.menuwatch.watch = CPU MATCH
-menu.itemname.menuwatch.randomtest = RANDOMTEST
-menu.itemname.menuwatch.replay = REPLAY
-menu.itemname.menuwatch.back = BACK
-
-; Options
+menu.itemname.training = TRAINING
 menu.itemname.options = OPTIONS
-
-; Exit Game
+; Credits (external/mods/pulp-credits.lua)
+menu.itemname.credits = CREDITS
 menu.itemname.exit = EXIT
+
+; Left out: teamversus, versuscoop, menunetwork (online play), randomtest (for developers), bonusgames (there are none), replay
 
 ;----------------------------
 ;Title background definition
@@ -470,8 +440,9 @@ portrait.scale = .1583,.1583
 portrait.loading.spr = 1000,0
 portrait.loading.offset = 0,0
 portrait.loading.scale = .25,.25
-title.offset = 640,48              ;Position of title (Arcade Mode, etc)
+title.offset = 640,54              ;Position of title (Arcade Mode, etc)
 title.font = 4,0,0                 ;Font of title (-1 for none)
+title.scale = 0.8, 0.8
 title.layerno = 2
 
 ; Text rendered using title element (hardcoded in Mugen)
@@ -1960,9 +1931,9 @@ fadein.col = 0, 0, 0
 fadeout.time = 10
 fadeout.col = 0, 0, 0
 ;fadeout.anim = 
-title.offset = 640,48
+title.offset = 640,54
 title.font = 4,0,0
-title.scale = 1.0, 1.0
+title.scale = 0.8, 0.8
 title.text = OPTIONS
 menu.pos = 414, 99
 menu.item.offset = 0, 0
@@ -2126,9 +2097,9 @@ fadein.time = 10
 fadein.col = 0, 0, 0
 fadeout.time = 10
 fadeout.col = 0, 0, 0
-title.offset = 640,48
+title.offset = 640,54
 title.font = 4,0,0
-title.scale = 1.0, 1.0
+title.scale = 0.8, 0.8
 title.text = REPLAY SELECT
 menu.pos = 414, 99
 menu.item.offset = 0, 0
@@ -2200,9 +2171,9 @@ fadein.time = 0
 fadein.col = 0, 0, 0
 fadeout.time = 0
 fadeout.col = 0, 0, 0
-title.offset = 640,48
+title.offset = 640,54
 title.font = 4,0,0
-title.scale = 1.0, 1.0
+title.scale = 0.8, 0.8
 title.text = PAUSE
 menu.pos = 414, 99
 menu.item.offset = 0, 0
@@ -2729,6 +2700,362 @@ overlay.col = 0, 0, 0
 overlay.alpha = 0, 128
 done.snd = 100, 0
 cancel.snd = 100, 2
+
+; PORTUGUESE: the texts of the menus. Anything not here stays as in the English sections above.
+
+[pt.Title Info]
+menu.title.uppercase = 0
+loading.text = CARREGANDO...
+footer.info.text = Aperte F1 ou segure Menu para ajuda
+connecting.text = Esperando o jogador 2... (%s)
+connecting.join.text = Conectando a %s... (%s)
+textinput.name.text = Digite um nome para a partida, por exemplo: Dalva.\nPara apagar um que já existe, use DELETE.
+textinput.address.text = Digite o endereço IP da partida, por exemplo: 127.0.0.1\nPara colar um texto copiado, use INSERT.
+menu.itemname.storymode = HISTÓRIA
+menu.itemname.storymode.back = VOLTAR
+menu.itemname.menuarcade = ARCADE
+menu.itemname.menuarcade.arcade = SOLO
+menu.itemname.menuarcade.teamarcade = EM EQUIPE
+menu.itemname.menuarcade.teamcoop = COOPERATIVO
+menu.itemname.menuarcade.menumore = MAIS MODOS
+menu.itemname.menuarcade.menumore.survival = SOBREVIVÊNCIA
+menu.itemname.menuarcade.menumore.survivalcoop = SOBREVIVÊNCIA A DOIS
+menu.itemname.menuarcade.menumore.timeattack = CONTRA O TEMPO
+menu.itemname.menuarcade.menumore.watch = CPU CONTRA CPU
+menu.itemname.menuarcade.menumore.back = VOLTAR
+menu.itemname.menuarcade.back = VOLTAR
+menu.itemname.menuversus = VERSUS
+menu.itemname.menuversus.freebattle = LUTA RÁPIDA
+menu.itemname.menuversus.versus = 1P VS 2P
+menu.itemname.menuversus.back = VOLTAR
+menu.itemname.server.netplayversus = VERSUS
+menu.itemname.server.netplayteamcoop = ARCADE A DOIS
+menu.itemname.server.netplaysurvivalcoop = SOBREVIVÊNCIA A DOIS
+menu.itemname.server.back = SAIR
+menu.itemname.training = TREINO
+menu.itemname.options = OPÇÕES
+menu.itemname.credits = CRÉDITOS
+menu.itemname.exit = SAIR
+
+[pt.Select Info]
+title.arcade.text = ARCADE
+title.teamarcade.text = ARCADE EM EQUIPE
+title.teamcoop.text = ARCADE COOPERATIVO
+title.versus.text = VERSUS
+title.teamversus.text = VERSUS EM EQUIPE
+title.versuscoop.text = VERSUS COOPERATIVO
+title.freebattle.text = LUTA RÁPIDA
+title.storymode.text = HISTÓRIA
+title.netplayversus.text = VERSUS ONLINE
+title.netplayteamcoop.text = ARCADE ONLINE
+title.netplaysurvivalcoop.text = SOBREVIVÊNCIA ONLINE
+title.training.text = TREINO
+title.timeattack.text = CONTRA O TEMPO
+title.survival.text = SOBREVIVÊNCIA
+title.survivalcoop.text = SOBREVIVÊNCIA A DOIS
+title.watch.text = CPU CONTRA CPU
+p1.teammenu.selftitle.text = EQUIPE
+p1.teammenu.enemytitle.text = EQUIPE
+p2.teammenu.selftitle.text = EQUIPE
+p2.teammenu.enemytitle.text = EQUIPE
+teammenu.itemname.single = Solo
+teammenu.itemname.simul = Simul
+teammenu.itemname.tag = Tag
+teammenu.itemname.turns = Turno
+p1.palmenu.text.text = Cor
+p2.palmenu.text.text = Cor
+
+[pt.VS Screen]
+match.text = Luta %i
+stage.text = Próxima fase: %s
+
+[pt.Victory Screen]
+winquote.text = Vitória!
+
+[pt.Continue Screen]
+continue.text = CONTINUAR?
+yes.text = SIM
+yes.active.text = SIM
+no.text = NÃO
+no.active.text = NÃO
+credits.text = FICHAS: %d
+
+[pt.Win Screen]
+wintext.text = Parabéns!
+
+[pt.Survival Results Screen]
+winstext.text = Rounds vencidos: %i
+
+[pt.Time Attack Results Screen]
+winstext.text = Tempo: %m:%s.%x
+
+[pt.Hiscore Info]
+title.arcade.text = Ranking: Arcade
+title.teamarcade.text = Ranking: Arcade em equipe
+title.teamcoop.text = Ranking: Arcade cooperativo
+title.timeattack.text = Ranking: Contra o tempo
+title.survival.text = Ranking: Sobrevivência
+title.survivalcoop.text = Ranking: Sobrevivência a dois
+title.rank.text = Lugar
+title.result.text = Resultado
+title.name.text = Nome
+title.face.text = Lutador
+item.rank.text = %d
+item.rank.1.text = %d
+item.rank.2.text = %d
+item.rank.3.text = %d
+item.result.win.text = Fase %d
+
+[pt.Option Info]
+title.text = OPÇÕES
+menu.title.uppercase = 0
+textinput.port.text = Digite a porta, por exemplo: 7500.\nENTER para aceitar.\nESC para cancelar.
+textinput.reswidth.text = Digite a largura da tela.\nENTER para aceitar.\nESC para cancelar.
+textinput.resheight.text = Digite a altura da tela.\nENTER para aceitar.\nESC para cancelar.
+textinput.aspectwidth.text = Digite a largura da proporção.\nENTER para aceitar.\nESC para cancelar.
+textinput.aspectheight.text = Digite a altura da proporção.\nENTER para aceitar.\nESC para cancelar.
+menu.itemname.menugame = Jogo
+menu.itemname.menugame.language = Idioma
+menu.itemname.menugame.difficulty = Dificuldade
+menu.itemname.menugame.roundtime = Limite de tempo
+menu.itemname.menugame.lifemul = Vida
+menu.itemname.menugame.singlevsteamlife = Vida: solo contra equipe
+menu.itemname.menugame.gamespeed = Velocidade do jogo
+menu.itemname.menugame.roundsnumsingle = Rounds para vencer (solo)
+menu.itemname.menugame.maxdrawgames = Máximo de empates
+menu.itemname.menugame.credits = Fichas
+menu.itemname.menugame.aipalette = Cores no arcade
+menu.itemname.menugame.aisurvivalpalette = Cores na sobrevivência
+menu.itemname.menugame.airamping = Dificuldade crescente
+menu.itemname.menugame.quickcontinue = Continuar rápido
+menu.itemname.menugame.autoguard = Defesa automática
+menu.itemname.menugame.dizzy = Tontura
+menu.itemname.menugame.guardbreak = Quebra de defesa
+menu.itemname.menugame.redlife = Vida vermelha
+menu.itemname.menugame.teamduplicates = Repetir na equipe
+menu.itemname.menugame.teamlifeshare = Equipe divide a vida
+menu.itemname.menugame.teampowershare = Equipe divide a energia
+menu.itemname.menugame.spacer1 = -
+menu.itemname.menugame.menutag = Modo Tag
+menu.itemname.menugame.menutag.roundsnumtag = Rounds para vencer (Tag)
+menu.itemname.menugame.menutag.losekotag = Perde se o parceiro cair
+menu.itemname.menugame.menutag.spacer1 = -
+menu.itemname.menugame.menutag.mintag = Mínimo de lutadores
+menu.itemname.menugame.menutag.maxtag = Máximo de lutadores
+menu.itemname.menugame.menutag.spacer2 = -
+menu.itemname.menugame.menutag.back = Voltar
+menu.itemname.menugame.menusimul = Modo Simul
+menu.itemname.menugame.menusimul.roundsnumsimul = Rounds para vencer (Simul)
+menu.itemname.menugame.menusimul.losekosimul = Perde se o jogador cair
+menu.itemname.menugame.menusimul.spacer1 = -
+menu.itemname.menugame.menusimul.minsimul = Mínimo de lutadores
+menu.itemname.menugame.menusimul.maxsimul = Máximo de lutadores
+menu.itemname.menugame.menusimul.spacer2 = -
+menu.itemname.menugame.menusimul.back = Voltar
+menu.itemname.menugame.menuturns = Modo Turnos
+menu.itemname.menugame.menuturns.turnsrecoverybase = Recuperação básica
+menu.itemname.menugame.menuturns.turnsrecoverybonus = Bônus de recuperação
+menu.itemname.menugame.menuturns.spacer1 = -
+menu.itemname.menugame.menuturns.minturns = Mínimo de lutadores
+menu.itemname.menugame.menuturns.maxturns = Máximo de lutadores
+menu.itemname.menugame.menuturns.spacer2 = -
+menu.itemname.menugame.menuturns.back = Voltar
+menu.itemname.menugame.back = Voltar
+menu.itemname.menuvideo = Vídeo
+menu.itemname.menuvideo.renderer = Renderizador
+menu.itemname.menuvideo.renderer.gles32 = OpenGL ES 3.2
+menu.itemname.menuvideo.renderer.gl33 = OpenGL 3.3
+menu.itemname.menuvideo.renderer.vk13 = Vulkan 1.3
+menu.itemname.menuvideo.renderer.spacer1 = -
+menu.itemname.menuvideo.renderer.back = Voltar
+menu.itemname.menuvideo.resolution = Resolução
+menu.itemname.menuvideo.resolution.320x240 = 320x240    (4:3 QVGA)
+menu.itemname.menuvideo.resolution.640x480 = 640x480    (4:3 VGA)
+menu.itemname.menuvideo.resolution.960x720 = 960x720    (4:3 HD)
+menu.itemname.menuvideo.resolution.1280x720 = 1280x720   (16:9 HD)
+menu.itemname.menuvideo.resolution.1600x900 = 1600x900   (16:9 HD+)
+menu.itemname.menuvideo.resolution.1920x1080 = 1920x1080  (16:9 FHD)
+menu.itemname.menuvideo.resolution.spacer1 = -
+menu.itemname.menuvideo.resolution.customres = Personalizada
+menu.itemname.menuvideo.resolution.back = Voltar
+menu.itemname.menuvideo.fullscreen = Tela cheia
+menu.itemname.menuvideo.vsync = VSync
+menu.itemname.menuvideo.aspectratio = Proporção da tela
+menu.itemname.menuvideo.aspectratio.defaultaspect = Padrão
+menu.itemname.menuvideo.aspectratio.stageaspect = Do cenário
+menu.itemname.menuvideo.aspectratio.4x3 = 4:3
+menu.itemname.menuvideo.aspectratio.16x9 = 16:9
+menu.itemname.menuvideo.aspectratio.customaspect = Personalizada
+menu.itemname.menuvideo.aspectratio.spacer1 = -
+menu.itemname.menuvideo.aspectratio.back = Voltar
+menu.itemname.menuvideo.keepaspect = Manter proporção
+menu.itemname.menuvideo.windowscalemode = Ajuste à janela
+menu.itemname.menuvideo.msaa = MSAA
+menu.itemname.menuvideo.shaders = Shaders
+menu.itemname.menuvideo.shaders.spacer1 = -
+menu.itemname.menuvideo.shaders.noshader = Desativar
+menu.itemname.menuvideo.shaders.back = Voltar
+menu.itemname.menuvideo.model = Modelos 3D
+menu.itemname.menuvideo.model.enablemodel = Modelo 3D
+menu.itemname.menuvideo.model.enablemodelshadow = Sombra
+menu.itemname.menuvideo.model.spacer1 = -
+menu.itemname.menuvideo.model.back = Voltar
+menu.itemname.menuvideo.spacer1 = -
+menu.itemname.menuvideo.back = Voltar
+menu.itemname.menuaudio = Áudio
+menu.itemname.menuaudio.mastervolume = Volume geral
+menu.itemname.menuaudio.bgmvolume = Volume da música
+menu.itemname.menuaudio.sfxvolume = Volume dos efeitos
+menu.itemname.menuaudio.audioducking = Abaixar a música
+menu.itemname.menuaudio.stereoeffects = Efeitos estéreo
+menu.itemname.menuaudio.panningrange = Alcance do estéreo
+menu.itemname.menuaudio.spacer1 = -
+menu.itemname.menuaudio.back = Voltar
+menu.itemname.menuinput = Controles
+menu.itemname.menuinput.keyboard = Teclado
+menu.itemname.menuinput.gamepad = Joystick
+menu.itemname.menuinput.spacer1 = -
+menu.itemname.menuinput.inputdefault = Padrão
+menu.itemname.menuinput.back = Voltar
+menu.itemname.menuengine = Motor do jogo
+menu.itemname.menuengine.players = Jogadores
+menu.itemname.menuengine.debugkeys = Teclas de depuração
+menu.itemname.menuengine.debugmode = Modo de depuração
+menu.itemname.menuengine.vsscreenloading = Carregar no versus
+menu.itemname.menuengine.turnsloading = Carregar nos turnos
+menu.itemname.menuengine.spacer1 = -
+menu.itemname.menuengine.back = Voltar
+menu.itemname.menunetplay = Jogo online
+menu.itemname.menunetplay.portchange = Mudar a porta
+menu.itemname.menunetplay.netcode = Netcode
+menu.itemname.menunetplay.framedelay = Atraso do rollback
+menu.itemname.menunetplay.spacer1 = -
+menu.itemname.menunetplay.back = Voltar
+menu.itemname.spacer1 = -
+menu.itemname.default = Valores padrão
+menu.itemname.spacer2 = -
+menu.itemname.savereturn = Salvar e voltar
+menu.itemname.return = Voltar sem salvar
+menu.valuename.none = Nenhum
+menu.valuename.random = Aleatório
+menu.valuename.default = Padrão
+menu.valuename.f = (F%i)
+menu.valuename.esc = (Esc)
+menu.valuename.page = (Tab)
+menu.valuename.nokey = Sem uso
+menu.valuename.presskey = Aperte uma tecla
+menu.valuename.yes = Sim
+menu.valuename.no = Não
+menu.valuename.enabled = Ligado
+menu.valuename.disabled = Desligado
+menu.valuename.normal = Normal
+menu.valuename.slow = Lenta %i
+menu.valuename.fast = Rápida %i
+menu.valuename.bilinear = Bilinear
+menu.valuename.nearest = Mais próximo
+menu.valuename.rollbacknetcode = Rollback
+menu.valuename.delaynetcode = Com atraso
+keymenu.itemname.configall = Configurar tudo
+keymenu.itemname.up = Cima
+keymenu.itemname.down = Baixo
+keymenu.itemname.left = Esquerda
+keymenu.itemname.right = Direita
+keymenu.itemname.a = A
+keymenu.itemname.b = B
+keymenu.itemname.c = C
+keymenu.itemname.x = X
+keymenu.itemname.y = Y
+keymenu.itemname.z = Z
+keymenu.itemname.start = Start
+keymenu.itemname.d = D
+keymenu.itemname.w = W
+keymenu.itemname.menu = Menu
+keymenu.itemname.back = Voltar
+keymenu.itemname.page = Página
+
+[pt.Pause Menu]
+title.text = PAUSA
+menu.title.uppercase = 0
+movelist.text.text = Lista de golpes não encontrada.
+menu.itemname.back = Continuar
+menu.itemname.menuinput = Controles
+menu.itemname.menuinput.keyboard = Teclado
+menu.itemname.menuinput.gamepad = Joystick
+menu.itemname.menuinput.spacer = -
+menu.itemname.menuinput.inputdefault = Padrão
+menu.itemname.menuinput.back = Voltar
+menu.itemname.commandlist = Lista de golpes
+menu.itemname.characterchange = Trocar de lutador
+menu.itemname.exit = Sair
+
+[pt.Training Pause Menu]
+title.text = PAUSA
+menu.title.uppercase = 0
+menu.valuename.dummycontrol_cooperative = Cooperativo
+menu.valuename.dummycontrol_ai = Computador
+menu.valuename.dummycontrol_manual = Manual
+menu.valuename.ailevel_1 = 1
+menu.valuename.ailevel_2 = 2
+menu.valuename.ailevel_3 = 3
+menu.valuename.ailevel_4 = 4
+menu.valuename.ailevel_5 = 5
+menu.valuename.ailevel_6 = 6
+menu.valuename.ailevel_7 = 7
+menu.valuename.ailevel_8 = 8
+menu.valuename.dummymode_stand = Em pé
+menu.valuename.dummymode_crouch = Abaixado
+menu.valuename.dummymode_jump = Pulando
+menu.valuename.dummymode_wjump = Pulo duplo
+menu.valuename.guardmode_none = Nenhuma
+menu.valuename.guardmode_auto = Automática
+menu.valuename.guardmode_all = Tudo
+menu.valuename.guardmode_random = Aleatório
+menu.valuename.fallrecovery_none = Nenhuma
+menu.valuename.fallrecovery_ground = No chão
+menu.valuename.fallrecovery_air = No ar
+menu.valuename.fallrecovery_random = Aleatório
+menu.valuename.distance_any = Qualquer
+menu.valuename.distance_close = Perto
+menu.valuename.distance_medium = Média
+menu.valuename.distance_far = Longe
+menu.valuename.buttonjam_none = Nenhum
+menu.valuename.buttonjam_a = A
+menu.valuename.buttonjam_b = B
+menu.valuename.buttonjam_c = C
+menu.valuename.buttonjam_x = X
+menu.valuename.buttonjam_y = Y
+menu.valuename.buttonjam_z = Z
+menu.valuename.buttonjam_s = Start
+menu.valuename.buttonjam_d = D
+menu.valuename.buttonjam_w = W
+menu.itemname.back = Continuar
+menu.itemname.menutraining = Treino
+menu.itemname.menutraining.dummycontrol = Controle do oponente
+menu.itemname.menutraining.ailevel = Nível do computador
+menu.itemname.menutraining.dummymode = Posição do oponente
+menu.itemname.menutraining.guardmode = Defesa
+menu.itemname.menutraining.fallrecovery = Recuperação da queda
+menu.itemname.menutraining.distance = Distância
+menu.itemname.menutraining.buttonjam = Botão repetido
+menu.itemname.menutraining.back = Voltar
+menu.itemname.menuinput = Controles
+menu.itemname.menuinput.keyboard = Teclado
+menu.itemname.menuinput.gamepad = Joystick
+menu.itemname.menuinput.spacer = -
+menu.itemname.menuinput.inputdefault = Padrão
+menu.itemname.menuinput.back = Voltar
+menu.itemname.commandlist = Lista de golpes
+menu.itemname.characterchange = Trocar de lutador
+menu.itemname.exit = Sair
+
+[pt.Warning Info]
+title.text = AVISO
+text.reload.text = Algumas opções só valem depois de reiniciar o jogo.\nAperte uma tecla para sair.
+text.noreload.text = Algumas opções só valem depois de reiniciar o jogo.\nAperte uma tecla para continuar.
+text.keys.text = Há botões repetidos.\nCada ação precisa de uma tecla diferente.\n\nAperte uma tecla para continuar.\nAperte ESC para restaurar.
+text.pad.text = Controle não encontrado.\nVeja se ele está conectado.
+text.disconnect.text = O jogador %d saiu.
+; END OF PORTUGUESE
 
 ; STORY >>> pulp-fight-story.py
 [Languages]

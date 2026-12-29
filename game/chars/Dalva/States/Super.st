@@ -2966,7 +2966,7 @@ fvar(5) = 0
 type = VarSet
 trigger1 = Time = 3 && NumEnemy
 trigger1 = (EnemyNear, StateNo != [120,155])
-var(17) = 43
+var(17) = 75
 
 [State 3400, Super Cancel Flash]
 type = PalFX
@@ -3006,8 +3006,8 @@ ownPal = 1
 [State 3400, SuperPause]
 type = SuperPause
 trigger1 = Time = 3
-time = 43
-moveTime = 43
+time = 75
+moveTime = 75
 p2DefMul = 1
 unHittable = 1
 anim = -1
@@ -3024,7 +3024,8 @@ channel = 0
 type = PlaySnd
 trigger1 = AnimElem = 7
 value = 3400,1
-channel = 0
+channel = 6 ; not 0, so the first word can finish
+stopOnGetHit = 1
 
 [State 3400, Throw]
 type = PlaySnd

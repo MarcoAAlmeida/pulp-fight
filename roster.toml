@@ -254,9 +254,24 @@ author = "SuperFromND"
 note = "MIT licence"
 
 # "default = true" plays in the menus and on every stage that doesn't name its own with music = "...".
+# screens = [...] plays on those instead of the default: title (and the credits), select, vs, victory, continue.
 [[song]]
 file = "cheeky-shuffle.mp3"
 name = "The cheeky shuffle"
 default = true
 web = true
 author = "Marco Almeida, made with AI (ACE-Step) in boterie"
+
+[[song]]
+file = "best-jazz-club.mp3"
+name = "The Best Jazz Club In New Orleans"
+screens = ["title"]
+author = "Paolo Argento"
+note = "Pixabay Content License, https://pixabay.com/music/traditional-jazz-the-best-jazz-club-in-new-orleans-164472/ (volume halved, fades added)"
+
+[[song]]
+file = "suspenseful-jazz.mp3"
+name = "Suspenseful Jazz - Film Noir Music"
+screens = ["select"]
+author = "Sonican"
+note = "Pixabay Content License, https://pixabay.com/music/suspense-suspenseful-jazz-film-noir-music-579923/ (volume lowered, fades added)"

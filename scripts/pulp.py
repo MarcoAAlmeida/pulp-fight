@@ -1,6 +1,6 @@
 """Pulp Fight's commands. Run from anywhere: python scripts/pulp.py <command>
 
-  update          write the selection screen, stage music and CREDITS.txt from roster.toml
+  update          write the selection screen, stage music, credits screen and CREDITS.txt from roster.toml
   play            update, then start the desktop game
   wasm            compile the browser engine into dist/web/ (needs Go)
   web             update, then pack the browser version into dist/web/
@@ -35,7 +35,7 @@ BUCKET, PREFIX = "jaime-games-media", "pulp-fight-files/objects"
 SITE = "https://games.jaime.stream/media"
 SONG = "sound/{}"
 # The desktop menu has more modes than a browser can offer: no network play, no way out of the program.
-WEB_MENU_OUT = r"menunetwork|server|exit|menuwatch\.replay"
+WEB_MENU_OUT = r"menuversus\.menunetwork|server|exit"
 
 
 def load(path):
@@ -74,6 +74,9 @@ def roster():
     stages, songs = {s["file"]: s for s in r["stage"]}, {s["file"] for s in r["song"]}
     if sum(bool(s.get("default")) for s in r["song"]) != 1:
         problems.append("exactly one song must be the default")
+    named = [k for s in r["song"] for k in s.get("screens", [])]
+    problems += [f"song screens: {k} is not one of {', '.join(SCREENS)}" for k in sorted(set(named) - set(SCREENS))]
+    problems += [f"song screens: {k} has more than one song" for k in SCREENS if named.count(k) > 1]
     for c in r["character"]:
         c.setdefault("file", f"{c['folder']}.def")
         if not (GAME / "chars" / c["folder"] / c["file"]).is_file():
@@ -141,9 +144,17 @@ def grid(text, count):
     return text[:a] + part + text[b:]
 
 
-def motif_music(text, song):
-    for k in ("title", "select", "vs", "victory", "continue"):
-        text = put(text, f"{k}.bgm", song)
+SCREENS = ("title", "select", "vs", "victory", "continue")
+
+
+def screen_song(r, screen):
+    """The screen's own song, if this version has one"""
+    return next((SONG.format(s["file"]) for s in r["song"] if screen in s.get("screens", [])), None) or default_song(r)
+
+
+def motif_music(text, r):
+    for k in SCREENS:
+        text = put(text, f"{k}.bgm", screen_song(r, k))
     return text
 
 
@@ -173,11 +184,53 @@ def credits_text(r, version):
             "  Rurouni, Elecbyte and others; see LICENSES.txt",
             "  Compatible with M.U.G.E.N, the engine by Elecbyte that started all this",
             "  Browser port: fiiight, by mathmati (MIT licence): https://github.com/mathmati/fiiight",
+            "  Menus in Electrorocket, by Neale Davidson (Pixel Sagas, https://www.pixelsagas.com; free for non-commercial use)",
             "  Titles in Alfa Slab One, by JM Sole, and text in Open Sans, by Steve Matteson (SIL Open Font License and Apache License)", "",
             "Street Fighter, Capcom vs. SNK and their characters belong to Capcom; The King of Fighters,",
             "Fatal Fury, Art of Fighting and theirs to SNK; Blair Dame and Garnet Sky to Arika.",
             "This game is not made or approved by any of them.", ""]
     return "\n".join(out)
+
+
+def credits_screen(r):
+    """The game's credits as a screen that scrolls up: ours from the list, then the engine's team, from credits-ikemen.def"""
+    rows, y = [], 60  # font, size, colour, text, height
+
+    def add(font, size, colour, text, space):
+        nonlocal y
+        rows.append((font, size, colour, text.replace('"', "'"), y))
+        y += space
+
+    red, ink, soft = "150,30,25", "35,28,24", "120,100,80"
+    add(1, 1.3, red, "PULP FIGHT", 70)
+    add(2, 0.8, ink, "A free, non-commercial fan game. Thank you to everyone here.", 130)
+    for kind, title in (("song", "MUSIC"), ("character", "CHARACTERS"), ("stage", "STAGES")):
+        add(1, 0.8, red, title, 72)
+        for e in r[kind]:
+            add(2, 1.0, ink, e["name"], 38)
+            more = [e["author"]] + [f"{word} {e[k]}" for k, word in (("based_on", "Based on"), ("from", "From a game by")) if e.get(k)]
+            note = re.sub(r"\s*\([^)]*\)|,?\s*https?://\S+", "", e.get("note", ""))  # addresses are in CREDITS.txt
+            for line in (*more, *([note] if note else [])):
+                add(2, 0.68, soft, line, 30)
+            y += 26
+        y += 60
+    add(1, 0.8, red, "ENGINE: IKEMEN GO", 72)
+    team = re.findall(r'(?m)^layer\d+\.text = "([^"\\]+)"', (GAME / "data/ikemen1/credits-ikemen.def").read_text("utf-8"))
+    for name in team:
+        heading = name.isupper() and name != "KUNG FU MAN"
+        y += 24 if heading else 0
+        add(2, 0.68 if heading else 0.9, soft if heading else ink, name, 34 if heading else 38)
+    y += 60
+    for line in ("Browser port: fiiight, by mathmati", "Menus in Electrorocket, by Neale Davidson (Pixel Sagas)", "Titles in Alfa Slab One, by JM Sole. Text in Open Sans, by Steve Matteson",
+                 "Characters and names from other games belong to Capcom, SNK and Arika.", "This game is not made or approved by them."):
+        add(2, 0.68, soft, line, 32)
+    speed = 1.5
+    out = ["; written from roster.toml by scripts/pulp.py", "[Info]", "localcoord = 1280,720", "", "[SceneDef]", "font1 = PulpTitle.def", "font2 = PulpText.def", "",
+           "[Scene 0]", "fadein.time = 20", "fadeout.time = 40", "clearcolor = 235,222,190", f"end.time = {round((y + 720) / speed)}", f"bgm = {screen_song(r, 'title')}"]
+    for i, (font, size, colour, text, at) in enumerate(rows):
+        out += [f"layer{i}.font = {font},0,0,{colour}", f"layer{i}.offset = 640,{720 + at}", f"layer{i}.velocity = 0,-{speed}",
+                f"layer{i}.scale = {size},{size}", f'layer{i}.text = "{text}"', f"layer{i}.textdelay = 0"]
+    return "\n".join(out) + "\n"
 
 
 def update():
@@ -186,11 +239,12 @@ def update():
     p = GAME / "data/select.def"
     save(p, select_def(load(p), d, "desktop"))
     p = GAME / "data/ikemen1/system.def"
-    save(p, motif_music(grid(load(p), len(d["character"])), default_song(r)))
+    save(p, motif_music(grid(load(p), len(d["character"])), d))
     for s in r["stage"]:
         p = GAME / "stages" / f"{s['file']}.def"
         save(p, stage_music(load(p), SONG.format(s["music"]) if s.get("music") else default_song(r)))
     (GAME / "CREDITS.txt").write_text(credits_text(d, "desktop"), "utf-8", newline="\r\n")
+    (GAME / "data/ikemen1/credits.def").write_text(credits_screen(d), "utf-8", newline="\n")
     config = GAME / "save/config.ini"
     if not config.exists():  # the engine adds every other setting at the first start
         save(config, fresh_config(80))
@@ -284,7 +338,7 @@ def web():
              if not n.startswith("lib/") and not n.lower().endswith((".exe", ".spv", ".ico", ".psd")) and "/icon-src/" not in n}
     files["data/select.def"] = select_def(load(GAME / "data/select.def"), w, "web").encode("latin-1")
 
-    s = grid(load(GAME / "data/ikemen1/system.def"), len(w["character"]))
+    s = motif_music(grid(load(GAME / "data/ikemen1/system.def"), len(w["character"])), w)
     s = re.sub(r"(?m)^(logo\.storyboard[ \t]*=)[^;\r\n]*", r"\1 ", s)  # the page's own cover is the opening
     s = re.sub(rf"(?m)^menu\.itemname\.(?:{WEB_MENU_OUT})[\w.]*[ \t]*=[^\n]*\n", "", s)
     files["data/ikemen1/system.def"] = s.encode("latin-1")
@@ -310,6 +364,7 @@ def web():
         files.pop(f"video/{video}", None)
 
     files["CREDITS.txt"] = credits_text(w, "web").encode("utf-8")
+    files["data/ikemen1/credits.def"] = credits_screen(w).encode("utf-8")
     # music off until the player turns it up in OPTIONS
     files["save/config.ini"] = fresh_config(80, "BGMVolume = 0\r\n").encode()
     write_zip(DIST / "web/content.zip", files)

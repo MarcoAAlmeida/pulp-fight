@@ -52,6 +52,8 @@ STAGES
 MUSIC
 
   The cheeky shuffle: Marco Almeida, made with AI (ACE-Step) in boterie
+  The Best Jazz Club In New Orleans: Paolo Argento. Pixabay Content License, https://pixabay.com/music/traditional-jazz-the-best-jazz-club-in-new-orleans-164472/ (volume halved, fades added)
+  Suspenseful Jazz - Film Noir Music: Sonican. Pixabay Content License, https://pixabay.com/music/suspense-suspenseful-jazz-film-noir-music-579923/ (volume lowered, fades added)
 
 ENGINE
 
@@ -60,6 +62,7 @@ ENGINE
   Rurouni, Elecbyte and others; see LICENSES.txt
   Compatible with M.U.G.E.N, the engine by Elecbyte that started all this
   Browser port: fiiight, by mathmati (MIT licence): https://github.com/mathmati/fiiight
+  Menus in Electrorocket, by Neale Davidson (Pixel Sagas, https://www.pixelsagas.com; free for non-commercial use)
   Titles in Alfa Slab One, by JM Sole, and text in Open Sans, by Steve Matteson (SIL Open Font License and Apache License)
 
 Street Fighter, Capcom vs. SNK and their characters belong to Capcom; The King of Fighters,

@@ -1,0 +1,12 @@
+; written by boterie's pulp-fight-font.py from ElectrorocketBold-82n0.ttf
+[FNT v2]
+fntversion = 2,00
+name = "PulpMenu"
+
+[Def]
+Type = bitmap
+BankType = palette
+Size = 55,44
+Spacing = -32,8
+Offset = 0,0
+File = PulpMenu.sff
