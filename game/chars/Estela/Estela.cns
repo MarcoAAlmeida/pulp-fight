@@ -13520,3 +13520,11 @@ type = Stopsnd
 trigger1 = StateNo = 5000 || StateNo = 5010 || StateNo = 5020 || StateNo = 5070 || StateNo = 5080 || StateNo = 5100
 trigger2 = StateNo = [150,159]
 channel = 0
+
+[Statedef -4]
+
+[State -4, Our size in a throw]
+type = angledraw
+trigger1 = animplayerno != playerno
+scale = 0.27027, 0.27027
+ignorehitpause = 1
