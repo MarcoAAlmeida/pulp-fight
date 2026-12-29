@@ -38,14 +38,35 @@ board "jaime.stream".
 - **Not a GitHub fork, on purpose.** It has IKEMEN's full history, so its changes
   can still be merged. The `upstream` remote is only for fetching: never push
   to it.
-- **Large files are not in git**, because git would keep every old version. They are
-  in the R2 bucket `jaime-games-media`, under `pulp-fight-files/objects/<sha256>`.
-  Anyone with the address can download them.
+- **Large files are never in git**: see "Large files".
 - **Edit `roster.toml`, not what is written from it**: `[Characters]` and
   `[ExtraStages]` in `game/data/select.def`, the size of the selection grid,
   the `bgmusic` line of each stage, and `game/CREDITS.txt`.
 - **Files under `game/` keep their exact bytes** (`.gitattributes`). Many are
   Latin-1 or Shift-JIS: don't convert them to UTF-8.
+
+## Large files
+
+Sprites, sounds, songs, films and libraries. Decided by Marco on 2026-12-29.
+
+| What | Home | Public |
+| --- | --- | --- |
+| Everything the desktop game loads | R2, `jaime-games-media`, under `pulp-fight-files/objects/<sha256>`, listed in `game-files.json` | yes |
+| The desktop release | one zip per version on GitHub Releases | yes |
+| The web version's files | R2, `jaime-games-media`, under `pulp-fight/<version>/` | yes |
+| Published films that no game loads | R2, `jaime-games-media`, under `films/<film>/` | yes |
+| Long story films | Marco's YouTube channel | yes |
+| Films still being decided | `game/video/drafts/`, on Marco's computer only | no |
+
+- **Git holds text and lists**, because it would keep every old version of a large
+  file. A fresh clone gets the files with `python scripts/pulp.py files get`.
+- **Upload first, then commit**: `files push`, then `game-files.json` with the
+  change. Otherwise the repo lists files nobody can download.
+- **The bucket is public. Ask Marco before every upload.**
+- **Moving a film out of `game/video/drafts/` means it ships.** Marco decides which.
+- **The game holds only the films it plays.** Longer ones go on YouTube.
+- R2's free 10 GB are for the whole Cloudflare account, boterie's archive and
+  studio included. Tell Marco before an upload would pass it.
 
 ## Rules
 
@@ -66,7 +87,7 @@ version.
 git clone https://github.com/MarcoAAlmeida/pulp-fight.git
 cd pulp-fight
 git remote add upstream https://github.com/ikemen-engine/Ikemen-GO.git
-python scripts/pulp.py files get     # the large files, about 500 MB
+python scripts/pulp.py files get     # the large files, about 600 MB
 python scripts/pulp.py play
 ```
 
@@ -87,7 +108,7 @@ FFmpeg is built too).
 2. Add it to `roster.toml`, with its author. Read its readme first, for the author's
    conditions and everyone they thank.
 3. `python scripts/pulp.py play`, and try it: a fight, a win, a loss.
-4. `python scripts/pulp.py files push` (needs a Cloudflare login), then commit.
+4. `python scripts/pulp.py files push` (needs a Cloudflare login; ask Marco first), then commit.
 
 Which version it goes to:
 
@@ -144,6 +165,9 @@ fork, without anything from `game/`.
 
 ## Release the desktop version
 
+The zip has everything on the desktop list, films included, so the game plays
+offline. The command stops if a large file is missing.
+
 1. `python scripts/pulp.py files check` finds nothing to push, and everything is
    committed and pushed.
 2. `python scripts/pulp.py desktop 0.2.0` writes
@@ -159,6 +183,10 @@ gh release create v0.2.0 dist/Pulp-Fight-v0.2.0-windows.zip \
 Zips go in Releases, never in git. Each one can be up to 2 GB. Old releases stay up.
 
 ## Release the web version
+
+It has its own schedule and version number, apart from the desktop's. **Until Marco
+closes the desktop version (planned for Friday 2027-01-01), don't mark, build or
+test anything for the web.** After that, the desktop's contents are trimmed for it.
 
 The page belongs to `jaime-games` (`games/pulp-fight/`); the engine and the pack are
 made here.
@@ -177,8 +205,10 @@ made here.
 5. Upload: the same `media.ts` command without `--local`.
 6. Commit `game.json` and `media.json`, and push. The push deploys the site.
 
-- Players download everything again with each new version, even for one song.
-- Don't make the pack smaller before someone has a real problem on a phone.
+- **Keep downloads as small as possible**: only what a player needs to start, and
+  the rest when it is used. Today it is one pack of about 180 MB, and players
+  download all of it again with each new version, even for one song. Splitting it
+  is the first web task.
 - The page's `fs-shim.js` and `touch.js` are our versions of the ones in
   `build/wasm/`.
 

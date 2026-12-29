@@ -52,8 +52,8 @@
   "sha256": "144cbeff285c0105e71562d0f3173b7728ecadd4473f0db3a5e40213ca84f03c"
  },
  "chars/Dalva/Sound.snd": {
-  "bytes": 3057044,
-  "sha256": "132f19a86ea8f87970c954ff4736410f0419bde533173996f2bb397e2f8c0591"
+  "bytes": 3564740,
+  "sha256": "42b25ad580120610e923f7a9ce8ceb7856e93376be4ee9e208edf4bdb62e622b"
  },
  "chars/Dalva/Sprite.sff": {
   "bytes": 12083595,
@@ -126,6 +126,18 @@
  "chars/King/Sprite.sff": {
   "bytes": 6570162,
   "sha256": "66d62187ac31251245acefa89c31cc27cf5bc7b1c696ccc1770f117ddf6366fe"
+ },
+ "chars/Ryo/Ryo.sff": {
+  "bytes": 95653449,
+  "sha256": "b1b8350e4abf5f72d6e2f253edf88461f564d4ed4a1f31ded86a2bb57cbc037a"
+ },
+ "chars/Ryo/Ryo.snd": {
+  "bytes": 14957722,
+  "sha256": "4945390b3312e4a5d8ae976d0e79267a995b260c42c2e9b5499cfdc485959885"
+ },
+ "chars/Ryo/ryuwin.mp3": {
+  "bytes": 145028,
+  "sha256": "706281a20bd71471782757c640517756f63a7f5268ce9412f6bca48056dbc802"
  },
  "chars/ryu/evilryu_preload.sff": {
   "bytes": 16916,
@@ -259,6 +271,10 @@
   "bytes": 12678,
   "sha256": "b9579be3dec03d9534d92b5aeb881c3bfd47034a513d7d107392823063912a2e"
  },
+ "data/ikemen1/fonts/PulpMenu.sff": {
+  "bytes": 464051,
+  "sha256": "6d94031259c55b6469eca35c5d4e774e10dcc9fd8f89640a7e3bba511121ccb9"
+ },
  "data/ikemen1/fonts/Round.sff": {
   "bytes": 100013,
   "sha256": "c205362ac0c3e4c24e85f98537fd603361c5fc8a0f122bf31146c4174736c660"
@@ -375,9 +391,17 @@
   "bytes": 666624,
   "sha256": "a5871579d1245b07432ee614c2fdc0bd3ef8617e4824edfa13b5335b4dd91a35"
  },
+ "sound/best-jazz-club.mp3": {
+  "bytes": 2823775,
+  "sha256": "4316b45e00e0cf354862cd0c75b2af3a0582c7e6883ff514a9af57c259b0db2c"
+ },
  "sound/cheeky-shuffle.mp3": {
   "bytes": 3218714,
   "sha256": "7904ceaf842a06e6b808e04e547fa632860ac38a86d02d08522eca6e1776f3a3"
+ },
+ "sound/suspenseful-jazz.mp3": {
+  "bytes": 2327239,
+  "sha256": "d4bd4ab8f9a310e06c4b05d197f864af49a5fc3a4ecc9a7c98749ca9869ec81e"
  },
  "stages/birthday.sff": {
   "bytes": 1078852,

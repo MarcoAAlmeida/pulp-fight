@@ -102,9 +102,10 @@ game/**/*.snd
 game/**/*.mp3
 game/**/*.ogg
 game/**/*.webm
+game/**/*.mp4
 game/**/*.glb
 game/lib/
 game/save/
-game/video/local/
+game/video/drafts/
 dist/
 __pycache__/

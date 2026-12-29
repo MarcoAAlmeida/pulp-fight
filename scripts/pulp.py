@@ -30,7 +30,7 @@ ROOT = Path(__file__).resolve().parents[1]
 GAME, DIST = ROOT / "game", ROOT / "dist"
 FILES, ENGINE_FILES = ROOT / "game-files.json", ROOT / "engine-files.json"
 LARGE = {".sff", ".snd", ".mp3", ".ogg", ".webm", ".glb", ".dll", ".exe"}
-LOCAL = ("save/", "video/local/")  # only on this computer: not in git, the bucket or a release
+LOCAL = ("save/", "video/drafts/")  # only on this computer: not in git, the bucket or a release
 BUCKET, PREFIX = "jaime-games-media", "pulp-fight-files/objects"
 SITE = "https://games.jaime.stream/media"
 SONG = "sound/{}"
@@ -298,6 +298,9 @@ def write_zip(path, files, top=""):
 def desktop(version):
     if not re.fullmatch(r"\d+\.\d+\.\d+", version):
         sys.exit("the version looks like 0.1.0")
+    missing = [n for n in json.loads(FILES.read_text("utf-8")) if not (GAME / n).is_file()]
+    if missing:
+        sys.exit("large files are missing here (python scripts/pulp.py files get):\n  " + "\n  ".join(missing))
     r = update()
     files = dict(pack_files(r, "desktop"))
     files["save/config.ini"] = fresh_config(80).encode()
