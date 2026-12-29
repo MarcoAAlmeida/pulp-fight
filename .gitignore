@@ -105,5 +105,6 @@ game/**/*.webm
 game/**/*.glb
 game/lib/
 game/save/
+game/video/local/
 dist/
 __pycache__/

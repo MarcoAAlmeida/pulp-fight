@@ -1,0 +1,71 @@
+[Info]
+name = "Ryo Nakamura"
+displayname = "Ryo Nakamura"
+lifebarname = "Ryo Nakamura"
+portraitscale = 0.25
+versiondate = 12,29,2026
+mugenversion = 1.1
+ikemenversion = 0.99
+author = "Phantom.of.the.Server" ; Marco's Ryo, on Ryu by Phantom.of.the.Server
+pal.defaults = 1,2,3,4,5,6,7,8,9,10,11,12
+localcoord = 320,240
+
+[Files]
+cmd = Ryo.cmd
+cns = Ryo.cns
+st1 = Ryo.def
+st2 = states/ryusystem.st
+st3 = states/ryunormal.st
+st4 = states/ryuspecial.st
+st5 = states/ryusuper.st
+st6 = states/ryuhelper.st
+st7 = states/ryuzss.zss
+st8 = states/inputs.zss
+st9 = config.txt
+stcommon = common1.cns
+sprite = Ryo.sff
+anim = Ryo.air
+sound = Ryo.snd
+movelist = movelist.dat
+
+[Statedef 5900]
+type = S
+anim = 9999
+
+[State 5900, varreset]
+type = varrangeset
+trigger1 = !roundsexisted
+value = 0
+
+[State 5900, varreset]
+type = varrangeset
+trigger1 = !roundsexisted
+fvalue = 0
+
+[State 5900, Palette]
+type = remappal
+trigger1 = 1
+source = 1, 1
+dest = 1, palno
+
+[State 5900, Mode Var]
+type = varset
+trigger1 = 1
+var(1) = 1
+
+[State 5900, Set PalFX 1 Colors]
+type = null
+;Blue (Default)
+trigger1 = 1
+trigger1 = 1 || map(palfx1_r) := 0 || map(palfx1_g) := 128 || map(palfx1_b) := 256
+
+[State 5900, Set PalFX 2 Colors]
+type = null
+;Fire (Default)
+trigger1 = 1
+trigger1 = 1 || map(palfx2_r) := 256 || map(palfx2_g) := 96 || map(palfx2_b) := 0
+
+[State 5900, End]
+type = changestate
+trigger1 = time > 0; Wait for enemy to be loaded
+value = 5901; Config

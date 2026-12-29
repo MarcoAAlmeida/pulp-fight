@@ -30,6 +30,7 @@ ROOT = Path(__file__).resolve().parents[1]
 GAME, DIST = ROOT / "game", ROOT / "dist"
 FILES, ENGINE_FILES = ROOT / "game-files.json", ROOT / "engine-files.json"
 LARGE = {".sff", ".snd", ".mp3", ".ogg", ".webm", ".glb", ".dll", ".exe"}
+LOCAL = ("save/", "video/local/")  # only on this computer: not in git, the bucket or a release
 BUCKET, PREFIX = "jaime-games-media", "pulp-fight-files/objects"
 SITE = "https://games.jaime.stream/media"
 SONG = "sound/{}"
@@ -228,7 +229,7 @@ def pack_files(r, version):
     out = left_out(r, version)
     for p in sorted(GAME.rglob("*")):
         name = p.relative_to(GAME).as_posix()
-        if p.is_file() and not name.startswith("save/") and not name.startswith(out) and p.suffix.lower() not in (".log", ".dmp"):
+        if p.is_file() and not name.startswith(LOCAL) and not name.startswith(out) and p.suffix.lower() not in (".log", ".dmp"):
             yield name, p
 
 
@@ -321,7 +322,7 @@ def web():
 
 def large():
     return {p.relative_to(GAME).as_posix(): p for p in sorted(GAME.rglob("*"))
-            if p.is_file() and p.suffix.lower() in LARGE and not p.relative_to(GAME).as_posix().startswith("save/")}
+            if p.is_file() and p.suffix.lower() in LARGE and not p.relative_to(GAME).as_posix().startswith(LOCAL)}
 
 
 def files(action):

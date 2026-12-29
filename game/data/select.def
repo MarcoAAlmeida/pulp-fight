@@ -4,6 +4,7 @@
 Dalva/Dalva.def, stages/kfm.def
 Bootleg/Bootleg.def, stages/bootleg-alley.def, order=0
 Estela/Estela.def, stages/estela-roof.def
+Ryo/Ryo.def, stages/pulp-dawn.def
 King/King.def, stages/KOFXI_South_Beach_Stage.def
 cvsmature/cvsmature.def, stages/estela-roof.def
 Chun_Li/Chun_Li.def, stages/chunlistage.def
@@ -36,7 +37,7 @@ stages/pulp-roof.def
  ;'maxmatches' parameter in [Characters] section)
 
  ;Maximum number of matches to fight before game ends in Arcade single mode.
-arcade.maxmatches = 14,0,0,0,0,0,0,0,0,0 
+arcade.maxmatches = 15,0,0,0,0,0,0,0,0,0 
 
  ;Like arcade.maxmatches, but applies to Arcade team modes.
 team.maxmatches = 4,1,1,0,0,0,0,0,0,0

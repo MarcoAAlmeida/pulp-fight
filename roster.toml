@@ -32,6 +32,13 @@ author = "Marco Almeida, drawn with AI in boterie"
 based_on = "CVS Mature by tJ, on a base by Warusaki3"
 
 [[character]]
+folder = "Ryo"
+name = "Ryo Nakamura"
+stage = "pulp-dawn"
+author = "Marco Almeida, drawn with AI in boterie"
+based_on = "Ryu by Phantom.of.the.Server"
+
+[[character]]
 folder = "King"
 name = "King"
 stage = "KOFXI_South_Beach_Stage"
