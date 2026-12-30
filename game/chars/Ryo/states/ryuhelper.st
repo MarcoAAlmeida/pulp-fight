@@ -2656,7 +2656,7 @@ scale = 1.05 + 0.025 * var(0), 1.05 + 0.025 * var(0)
 type = remappal
 trigger1 = !time
 source = 1, 1
-dest = 1, 7
+dest = 1, 1
 
 [State 1024, Trans]
 type = trans

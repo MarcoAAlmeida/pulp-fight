@@ -7,7 +7,7 @@ versiondate = 12,29,2026
 mugenversion = 1.1
 ikemenversion = 0.99
 author = "Phantom.of.the.Server" ; Marco's Ryo, on Ryu by Phantom.of.the.Server
-pal.defaults = 1,2,3,4,5,6,7,8,9,10,11,12
+pal.defaults = 1,2,3
 localcoord = 320,240
 
 [Files]
@@ -28,6 +28,21 @@ anim = Ryo.air
 sound = Ryo.snd
 movelist = movelist.dat
 
+[Palette Keymap]
+; 1 white, 2 oxblood, 3 black
+a = 1
+b = 2
+c = 3
+x = 1
+y = 2
+z = 3
+a2 = 1
+b2 = 2
+c2 = 3
+x2 = 1
+y2 = 2
+z2 = 3
+
 [Statedef 5900]
 type = S
 anim = 9999
@@ -47,6 +62,16 @@ type = remappal
 trigger1 = 1
 source = 1, 1
 dest = 1, palno
+
+[State 5900, Uniform]
+type = remapsprite
+trigger1 = palno = 2
+preset = "oxblood"
+
+[State 5900, Uniform]
+type = remapsprite
+trigger1 = palno = 3
+preset = "black"
 
 [State 5900, Mode Var]
 type = varset
