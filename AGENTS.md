@@ -55,7 +55,7 @@ Sprites, sounds, songs, films and libraries. Decided by Marco on 2026-12-29.
 | The desktop release | one zip per version on GitHub Releases | yes |
 | The web version's files | R2, `jaime-games-media`, under `pulp-fight/<version>/` | yes |
 | Published films that no game loads | R2, `jaime-games-media`, under `films/<film>/` | yes |
-| Long story films | Marco's YouTube channel | yes |
+| Long story films | YouTube, the Pulp Fighter channel (`@pulpfighter-jaime-stream`) | once Marco publishes them |
 | Films still being decided | `game/video/drafts/`, on Marco's computer only | no |
 
 - **Git holds text and lists**, because it would keep every old version of a large
@@ -64,7 +64,8 @@ Sprites, sounds, songs, films and libraries. Decided by Marco on 2026-12-29.
   change. Otherwise the repo lists files nobody can download.
 - **The bucket is public. Ask Marco before every upload.**
 - **Moving a film out of `game/video/drafts/` means it ships.** Marco decides which.
-- **The game holds only the films it plays.** Longer ones go on YouTube.
+- **The game holds only the films it plays.** Longer ones go on YouTube, uploaded as
+  private with the `youtube` MCP. The rules are in boterie's AGENTS.md, "YouTube".
 - R2's free 10 GB are for the whole Cloudflare account, boterie's archive and
   studio included. Tell Marco before an upload would pass it.
 
