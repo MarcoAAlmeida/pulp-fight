@@ -256,11 +256,12 @@ note = "MIT licence"
 # "default = true" plays in the menus and on every stage that doesn't name its own with music = "...".
 # screens = [...] plays on those instead of the default: title (and the credits), select, vs, victory, continue.
 [[song]]
-file = "cheeky-shuffle.mp3"
-name = "The cheeky shuffle"
+file = "jazz-drums.mp3"
+name = "Jazz Drums"
 default = true
 web = true
-author = "Marco Almeida, made with AI (ACE-Step) in boterie"
+author = "aktasok"
+note = "Pixabay Content License, https://pixabay.com/music/modern-jazz-jazz-drums-151324/ (volume lowered, silence trimmed)"
 
 [[song]]
 file = "best-jazz-club.mp3"

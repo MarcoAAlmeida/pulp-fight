@@ -79,8 +79,8 @@ This is our understanding, not legal advice.
   Both versions of the game include the credits.
 - **We leave out what we can't credit.** Several stages stayed out because we
   couldn't confirm who made them.
-- **The music is ours.** No soundtrack recordings from other games were added to the
-  menus or the stages.
+- **The music may be shared.** The menus and stages play songs whose licence allows it,
+  with credit. No soundtrack recordings from other games were added to them.
 - **Original readmes stay** in each character's folder, unchanged.
 
 Is something here yours, and the credit is wrong, or you would rather it wasn't
@@ -100,7 +100,14 @@ will correct it or take it out.
 | Eliza | SilentRipper and DivineWolf |
 | Blair | Dampir and DivineWolf |
 
-Stages, music and the rest are in [game/CREDITS.txt](game/CREDITS.txt).
+| Song | By |
+| --- | --- |
+| [Jazz Drums](https://pixabay.com/music/modern-jazz-jazz-drums-151324/) | aktasok |
+| [The Best Jazz Club In New Orleans](https://pixabay.com/music/traditional-jazz-the-best-jazz-club-in-new-orleans-164472/) | Paolo Argento |
+| [Suspenseful Jazz - Film Noir Music](https://pixabay.com/music/suspense-suspenseful-jazz-film-noir-music-579923/) | Sonican |
+
+The songs are used under the Pixabay Content License. Stages and the rest are in
+[game/CREDITS.txt](game/CREDITS.txt).
 
 Street Fighter, Capcom vs. SNK and their characters belong to Capcom; The King of
 Fighters, Fatal Fury, Art of Fighting and theirs to SNK; Blair Dame to Arika. None

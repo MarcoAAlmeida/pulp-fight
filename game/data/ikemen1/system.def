@@ -77,13 +77,13 @@ select.bgm.loop = 1
 select.bgm.loopstart = 
 select.bgm.loopend = 
   ;Music to play at versus screen.
-vs.bgm = sound/cheeky-shuffle.mp3 
+vs.bgm = sound/jazz-drums.mp3 
 vs.bgm.volume = 100
 vs.bgm.loop = 0
 vs.bgm.loopstart = 
 vs.bgm.loopend = 
   ;Music to play at victory screen.
-victory.bgm = sound/cheeky-shuffle.mp3 
+victory.bgm = sound/jazz-drums.mp3 
 victory.bgm.volume = 100
 victory.bgm.loop = 0
 victory.bgm.loopstart = 
@@ -101,7 +101,7 @@ replay.bgm.loop = 1
 replay.bgm.loopstart = 
 replay.bgm.loopend = 
   ;Music to play at continue screen.
-continue.bgm = sound/cheeky-shuffle.mp3 
+continue.bgm = sound/jazz-drums.mp3 
 continue.bgm.volume = 100
 continue.bgm.loop = 0
 continue.bgm.loopstart = 

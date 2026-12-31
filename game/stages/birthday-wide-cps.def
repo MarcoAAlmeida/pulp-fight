@@ -47,7 +47,7 @@ intensity = 92
 yscale = 0.15
 
 [Music]
-bgmusic = sound/cheeky-shuffle.mp3
+bgmusic = sound/jazz-drums.mp3
 bgvolume = 100
 
 [BGdef]

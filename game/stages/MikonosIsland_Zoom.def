@@ -7,7 +7,7 @@ versiondate = 2023
 mugenversion = 1.1
 
 [Music]
-bgmusic = sound/cheeky-shuffle.mp3
+bgmusic = sound/jazz-drums.mp3
 bgmvolume = 100
 
 [Camera]
