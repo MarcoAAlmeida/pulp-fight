@@ -195,8 +195,8 @@ menu.itemname.storymode.back = BACK
 ; Arcade
 menu.itemname.menuarcade = ARCADE
 menu.itemname.menuarcade.arcade = SINGLE MODE
-menu.itemname.menuarcade.teamarcade = TEAM ARCADE
-menu.itemname.menuarcade.teamcoop = TEAM CO-OP
+menu.itemname.menuarcade.teamarcade = 
+menu.itemname.menuarcade.teamcoop = 
 menu.itemname.menuarcade.menumore = MORE MODES
 menu.itemname.menuarcade.menumore.survival = SURVIVAL
 menu.itemname.menuarcade.menumore.survivalcoop = SURVIVAL CO-OP
@@ -222,7 +222,7 @@ menu.itemname.options = OPTIONS
 ; Credits (external/mods/pulp-credits.lua)
 menu.itemname.credits = CREDITS
 menu.itemname.exit = EXIT
-; Empty on purpose: without this line the engine adds its own TEAM VS at the end
+; Empty on purpose, like teamarcade and teamcoop above: without these lines the engine adds its own team modes at the end
 menu.itemname.teamversus = 
 
 ; Left out: versuscoop, menunetwork (online play), randomtest (for developers), bonusgames (there are none), replay
@@ -2717,8 +2717,8 @@ menu.itemname.storymode = HISTÓRIA
 menu.itemname.storymode.back = VOLTAR
 menu.itemname.menuarcade = ARCADE
 menu.itemname.menuarcade.arcade = SOLO
-menu.itemname.menuarcade.teamarcade = EM EQUIPE
-menu.itemname.menuarcade.teamcoop = COOPERATIVO
+menu.itemname.menuarcade.teamarcade = 
+menu.itemname.menuarcade.teamcoop = 
 menu.itemname.menuarcade.menumore = MAIS MODOS
 menu.itemname.menuarcade.menumore.survival = SOBREVIVÊNCIA
 menu.itemname.menuarcade.menumore.survivalcoop = SOBREVIVÊNCIA A DOIS
