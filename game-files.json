@@ -395,9 +395,9 @@
   "bytes": 2823775,
   "sha256": "4316b45e00e0cf354862cd0c75b2af3a0582c7e6883ff514a9af57c259b0db2c"
  },
- "sound/cheeky-shuffle.mp3": {
-  "bytes": 3218714,
-  "sha256": "7904ceaf842a06e6b808e04e547fa632860ac38a86d02d08522eca6e1776f3a3"
+ "sound/jazz-drums.mp3": {
+  "bytes": 1309718,
+  "sha256": "7554472f1424beac844b749ad857e4ac5f2c251cf249da651d6977a6fdc0217e"
  },
  "sound/suspenseful-jazz.mp3": {
   "bytes": 2327239,
