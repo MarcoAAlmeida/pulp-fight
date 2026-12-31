@@ -1177,6 +1177,14 @@ end
 main.t_unlockLua = {chars = {}, stages = {}, modes = {}}
 
 motif = loadMotif()
+
+--Pulp Fight: a fighter's moves in his other uniforms, for external/mods/uniforms.lua. They must be asked for before the fighters load.
+main.uniformMoves = 10000 --palette 2 has them at move + 20000, palette 3 at + 30000
+for _, v in ipairs({motif.select_info.p1.face.anim, motif.select_info.p1.face.done.anim, motif.vs_screen.p1.anim}) do
+	for pal = 2, 3 do
+		if v >= 0 then preloadListChar(v + pal * main.uniformMoves) end
+	end
+end
 if gameOption('Debug.DumpLuaTables') then main.f_printTable(motif, "debug/loadMotif.txt") end
 
 loadFightScreen()
