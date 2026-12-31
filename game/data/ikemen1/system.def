@@ -222,8 +222,10 @@ menu.itemname.options = OPTIONS
 ; Credits (external/mods/pulp-credits.lua)
 menu.itemname.credits = CREDITS
 menu.itemname.exit = EXIT
+; Empty on purpose: without this line the engine adds its own TEAM VS at the end
+menu.itemname.teamversus = 
 
-; Left out: teamversus, versuscoop, menunetwork (online play), randomtest (for developers), bonusgames (there are none), replay
+; Left out: versuscoop, menunetwork (online play), randomtest (for developers), bonusgames (there are none), replay
 
 ;----------------------------
 ;Title background definition
@@ -2736,6 +2738,7 @@ menu.itemname.training = TREINO
 menu.itemname.options = OPÇÕES
 menu.itemname.credits = CRÉDITOS
 menu.itemname.exit = SAIR
+menu.itemname.teamversus = 
 
 [pt.Select Info]
 title.arcade.text = ARCADE
